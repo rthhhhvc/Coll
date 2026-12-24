@@ -1,0 +1,80 @@
+11:56:40 watchdog: 56543 دیتاست پایش شد، 33260 فوری (≥0.35)، 17480 خطرناک (≥0.80)
+11:56:40 rate limited, sleeping 29 s
+11:57:09 rate limited, sleeping 0 s
+11:57:18 rate limited, sleeping 56 s
+11:58:14 rate limited, sleeping 0 s
+11:58:21 rate limited, sleeping 57 s
+11:59:18 rate limited, sleeping 0 s
+11:59:27 rate limited, sleeping 56 s
+12:00:23 rate limited, sleeping 0 s
+12:00:32 rate limited, sleeping 56 s
+12:01:28 rate limited, sleeping 0 s
+12:01:34 rate limited, sleeping 55 s
+12:02:30 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=7.10 +0
+12:02:38 rate limited, sleeping 51 s
+12:03:36 watchdog coinalyze ohlcv GUAUSDT_PERP.A 1min u=7.10 +0
+12:03:38 rate limited, sleeping 51 s
+12:04:38 rate limited, sleeping 51 s
+12:05:32 watchdog coinalyze open-interest GUAUSDT_PERP.A 1min u=7.10 +0
+12:05:36 rate limited, sleeping 52 s
+12:06:28 rate limited, sleeping 0 s
+12:06:37 rate limited, sleeping 56 s
+12:07:33 rate limited, sleeping 0 s
+12:07:40 rate limited, sleeping 57 s
+12:08:37 rate limited, sleeping 0 s
+12:08:43 rate limited, sleeping 55 s
+12:09:38 rate limited, sleeping 0 s
+12:09:43 rate limited, sleeping 55 s
+12:10:38 rate limited, sleeping 0 s
+12:10:45 rate limited, sleeping 57 s
+12:11:42 rate limited, sleeping 0 s
+12:11:51 watchdog coinalyze predicted-funding-rate GUAUSDT_PERP.A 1min u=7.10 +0
+12:11:51 rate limited, sleeping 56 s
+12:12:47 rate limited, sleeping 0 s
+12:12:56 rate limited, sleeping 56 s
+12:13:52 rate limited, sleeping 0 s
+12:14:01 rate limited, sleeping 56 s
+12:15:02 watchdog coinalyze ohlcv AMKR_USDT.Y 1min u=6.33 +23
+12:15:06 rate limited, sleeping 51 s
+12:16:04 rate limited, sleeping 52 s
+12:16:57 rate limited, sleeping 0 s
+12:17:02 rate limited, sleeping 55 s
+12:17:57 rate limited, sleeping 0 s
+12:18:04 watchdog coinalyze ohlcv 131.T 1min u=6.25 +105
+12:18:06 rate limited, sleeping 56 s
+12:19:02 rate limited, sleeping 0 s
+12:19:09 rate limited, sleeping 57 s
+12:20:06 rate limited, sleeping 0 s
+12:20:15 rate limited, sleeping 56 s
+12:21:11 rate limited, sleeping 0 s
+12:21:18 rate limited, sleeping 57 s
+12:22:15 rate limited, sleeping 0 s
+12:22:24 watchdog coinalyze ohlcv 53.T 1min u=6.22 +158
+12:22:24 rate limited, sleeping 56 s
+12:23:20 rate limited, sleeping 0 s
+12:23:29 rate limited, sleeping 56 s
+12:24:34 watchdog coinalyze ohlcv BEIGENE_USDT.Y 1min u=6.11 +7
+12:24:34 rate limited, sleeping 51 s
+12:25:34 rate limited, sleeping 51 s
+12:26:27 watchdog coinalyze ohlcv BIREN_USDT.Y 1min u=5.98 +27
+12:26:34 rate limited, sleeping 51 s
+12:27:29 watchdog coinalyze ohlcv BOTZ_USDT.Y 1min u=5.95 +3
+12:27:29 rate limited, sleeping 56 s
+12:28:25 rate limited, sleeping 0 s
+12:28:30 rate limited, sleeping 55 s
+12:29:25 rate limited, sleeping 0 s
+12:29:32 rate limited, sleeping 58 s
+12:30:34 rate limited, sleeping 56 s
+12:31:30 rate limited, sleeping 0 s
+12:31:37 rate limited, sleeping 57 s
+12:32:34 rate limited, sleeping 0 s
+12:32:43 watchdog coinalyze ohlcv 144.T 1min u=5.90 +92
+12:32:43 rate limited, sleeping 56 s
+12:33:39 rate limited, sleeping 0 s
+12:33:45 rate limited, sleeping 55 s
+12:34:40 rate limited, sleeping 0 s
+12:34:48 rate limited, sleeping 55 s
+12:35:44 rate limited, sleeping 0 s
+12:35:52 rate limited, sleeping 56 s
+12:36:49 rate limited, sleeping 0 s
+12:36:57 watchdog coinalyze ohlcv 149.T 1min u=5.89 +139

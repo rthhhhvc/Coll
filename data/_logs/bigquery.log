@@ -1,0 +1,36 @@
+17:51:58 bq usage unavailable: Forbidden("Access Denied: Table genial-theory-517213-a6:region-us.INFORMATION_SCHEMA.JOBS_BY_PROJECT: User does not have the required permissions ('bigquery.job
+17:52:52 bigquery discover: 29 دیتاست، 14 کوئری خودکار
+17:52:53 bigquery bitcoin_tx +6
+17:52:54 bigquery bitcoin_tx +0
+17:52:55 bigquery bitcoin_cash_tx +0
+17:52:55 bigquery bitcoin_cash_tx +0
+17:52:56 bigquery dash_tx +0
+17:52:56 bigquery dash_tx +0
+17:52:57 bigquery dogecoin_tx +0
+17:52:58 bigquery dogecoin_tx +0
+17:52:59 bigquery litecoin_tx +0
+17:52:59 bigquery litecoin_tx +0
+17:53:00 bigquery zcash_tx +0
+17:53:01 bigquery zcash_tx +0
+17:53:02 bigquery ethereum_tx +6
+17:53:03 bigquery ethereum_tx +0
+17:53:04 bigquery ethereum_classic_tx +0
+17:53:04 bigquery ethereum_classic_tx +0
+17:53:05 bigquery eth_usdt_transfers +6
+17:53:06 bigquery eth_usdc_transfers +6
+17:53:06 FAIL bigquery eth_dai_transfers BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')
+17:53:07 bigquery crypto_solana_mainnet_us__Accounts +0
+17:53:08 bigquery crypto_solana_mainnet_us__Accounts +13
+17:53:10 bigquery crypto_solana_mainnet_us__Block Rewards +0
+17:53:11 bigquery crypto_solana_mainnet_us__Block Rewards +13
+17:53:12 bigquery crypto_solana_mainnet_us__Blocks +0
+17:53:13 bigquery crypto_solana_mainnet_us__Blocks +13
+17:53:17 FAIL bigquery crypto_solana_mainnet_us__Instructions BadRequest('GET https://bigquery.googleapis.com/bigquery/v2/projects/genial-theory-517213-a6/queries/fa3b9c69-1865-4310-a3b5-4567ebd7abf1?maxResults=0&location=us-central1&prettyPrint=false: Query exc
+17:53:18 FAIL bigquery crypto_solana_mainnet_us__Instructions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 137093971968 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
+17:53:18 FAIL bigquery crypto_solana_mainnet_us__Token Transfers InternalServerError('Query exceeded limit for bytes billed: 30000000000. 272273244160 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000
+17:53:19 bigquery crypto_solana_mainnet_us__Token Transfers +13
+17:53:21 bigquery crypto_solana_mainnet_us__Tokens +0
+17:53:21 bigquery crypto_solana_mainnet_us__Tokens +13
+17:53:27 FAIL bigquery crypto_solana_mainnet_us__Transactions BadRequest('GET https://bigquery.googleapis.com/bigquery/v2/projects/genial-theory-517213-a6/queries/b535c63b-0ee6-4216-be0b-9e57f1cdf583?maxResults=0&location=us-central1&prettyPrint=false: Query exc
+17:53:28 FAIL bigquery crypto_solana_mainnet_us__Transactions InternalServerError('Query exceeded limit for bytes billed: 30000000000. 33735835648 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.
+17:53:32 bigquery +6
