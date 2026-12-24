@@ -1,0 +1,128 @@
+{
+ "bgeometrics:delta-cap": {
+  "attempts": 5,
+  "detail": "HTTP 500",
+  "first_seen": "2026-12-05 19:22",
+  "last_seen": "2026-12-18 21:26",
+  "source": "bgeometrics"
+ },
+ "bgeometrics:difficulty-BTC": {
+  "attempts": 5,
+  "detail": "HTTP 404",
+  "first_seen": "2026-12-03 19:42",
+  "last_seen": "2026-12-23 13:03",
+  "source": "bgeometrics"
+ },
+ "bigquery:crypto_solana_mainnet_us__Instructions": {
+  "attempts": 26,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 141253672960 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000",
+  "first_seen": "2026-12-17 05:37",
+  "last_seen": "2026-12-24 10:58",
+  "source": "bigquery"
+ },
+ "bigquery:crypto_solana_mainnet_us__Transactions": {
+  "attempts": 26,
+  "detail": "InternalServerError('Query exceeded limit for bytes billed: 30000000000. 34407972864 or higher required.; reason: bytesBilledLimitExceeded, message: Query exceeded limit for bytes billed: 30000000000.",
+  "first_seen": "2026-12-17 05:37",
+  "last_seen": "2026-12-24 10:58",
+  "source": "bigquery"
+ },
+ "bigquery:eth_dai_transfers": {
+  "attempts": 12,
+  "detail": "BadRequest('Integer Overflow; reason: invalidQuery, location: query, message: Integer Overflow')",
+  "first_seen": "2026-12-19 08:28",
+  "last_seen": "2026-12-24 10:58",
+  "source": "bigquery"
+ },
+ "blockchain_info:market-cap": {
+  "attempts": 1,
+  "detail": "HTTP 503",
+  "first_seen": "2026-12-20 19:09",
+  "last_seen": "2026-12-20 19:09",
+  "source": "blockchain_info"
+ },
+ "blockchair:bitcoin-sv": {
+  "attempts": 694,
+  "detail": "HTTP 404",
+  "first_seen": "2026-12-18 16:27",
+  "last_seen": "2026-12-24 16:50",
+  "source": "blockchair"
+ },
+ "blockchair:polkadot": {
+  "attempts": 693,
+  "detail": "HTTP 404",
+  "first_seen": "2026-12-18 16:28",
+  "last_seen": "2026-12-24 16:51",
+  "source": "blockchair"
+ },
+ "blockchair:solana": {
+  "attempts": 693,
+  "detail": "HTTP 404",
+  "first_seen": "2026-12-18 16:28",
+  "last_seen": "2026-12-24 16:51",
+  "source": "blockchair"
+ },
+ "blockchair:tezos": {
+  "attempts": 694,
+  "detail": "HTTP 404",
+  "first_seen": "2026-12-18 16:27",
+  "last_seen": "2026-12-24 16:50",
+  "source": "blockchair"
+ },
+ "blockchair:tron": {
+  "attempts": 693,
+  "detail": "HTTP 404",
+  "first_seen": "2026-12-18 16:28",
+  "last_seen": "2026-12-24 16:51",
+  "source": "blockchair"
+ },
+ "bybit:blocked": {
+  "attempts": 9,
+  "detail": "HTTP 403 from https://api.bybit.com/v5/market/open-interest (احتمالاً IP آمریکا/محدودیت منطقه‌ای)",
+  "first_seen": "2026-12-10 19:30",
+  "last_seen": "2026-12-21 04:38",
+  "source": "bybit"
+ },
+ "defillama:overview:derivatives": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:snapshot:categories": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:snapshot:oracles": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:snapshot:raises": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:snapshot:treasuries": {
+  "attempts": 1,
+  "detail": "HTTP 402",
+  "first_seen": "2026-12-14 08:22",
+  "last_seen": "2026-12-14 08:22",
+  "source": "defillama"
+ },
+ "defillama:tvl_XO": {
+  "attempts": 12,
+  "detail": "HTTP 404",
+  "first_seen": "2026-12-14 06:28",
+  "last_seen": "2026-12-24 13:09",
+  "source": "defillama"
+ }
+}
