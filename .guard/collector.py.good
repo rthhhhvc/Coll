@@ -4803,6 +4803,313 @@ def run_all(_argv=None):
                _web_if_configured, report))
 
 
+# ------------------------------------------------ مهاجرت به ریپوی جدید (Release + داده‌های git + فایل‌های کد)
+# استفاده (روی Actions ریپوی جدید؛ نت شما مصرف نمی‌شود):  python collector.py migrate [owner/repo] [releases|git|all]
+# ریپوی مبدأ از آرگومان، یا env MIGRATE_FROM، یا env URL (خط اول run/migrate-N.txt)، یا Farshidtbn/derivs-data خوانده می‌شود.
+# هر بار اجرا بی‌خطر و ادامه‌دار است (آنچه قبلاً با همان نام و اندازه منتقل شده رد می‌شود). مبدأ فقط خوانده می‌شود.
+def _mg_token():
+    return os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
+
+
+def _mg_api(path, params=None, tries=6):
+    hdr = dict(UA)
+    hdr["Accept"] = "application/vnd.github+json"
+    if _mg_token():
+        hdr["Authorization"] = "Bearer " + _mg_token()
+    for i in range(tries):
+        try:
+            r = requests.get("https://api.github.com" + path, params=params, headers=hdr, timeout=60)
+            if r.status_code == 200:
+                return r.json()
+            if r.status_code == 404:
+                return None
+            if r.status_code in (403, 429):
+                log("migrate: API limit/denied", r.status_code, "؛ صبر ۶۰ ثانیه")
+                time.sleep(60)
+                continue
+        except Exception as e:
+            log("migrate: API error", repr(e)[:120])
+        time.sleep(5 * (i + 1))
+    return None
+
+
+def _mg_list_releases(repo):
+    out, page = [], 1
+    while True:
+        part = _mg_api("/repos/%s/releases" % repo, {"per_page": 100, "page": page})
+        if part is None:
+            return None            # خطا ≠ «خالی»؛ بالادست باید بداند فهرست ناقص است
+        if not part:
+            return out
+        out += part
+        page += 1
+
+
+def _mg_merge_jsonl(path_new, path_old):
+    """سری‌زمانی jsonl: اجتماع ردیف‌ها با کلید (t, trade_id)؛ ردیف ریپوی جدید ارجح. فایل غیرزمانی دست نمی‌خورد. تعداد ردیف افزوده‌شده را برمی‌گرداند."""
+    rows = {}
+    n_new = 0
+    for idx, p in enumerate((path_old, path_new)):    # دومی (جدید) روی اولی می‌نشیند
+        with open(p, encoding="utf-8") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    d = json.loads(line)
+                except Exception:
+                    continue
+                if not isinstance(d, dict) or "t" not in d:
+                    return 0
+                k = (d["t"], str(d.get("trade_id", "")))
+                if idx == 0:
+                    rows[k] = line
+                else:
+                    rows[k] = line
+    # فقط در صورتی بنویس که از ریپوی قدیم ردیفی اضافه باشد
+    with open(path_new, encoding="utf-8") as f:
+        have = sum(1 for ln in f if ln.strip())
+    if len(rows) <= have:
+        return 0
+    tmp = path_new + ".mg"
+    with open(tmp, "w", encoding="utf-8") as f:
+        for k in sorted(rows, key=lambda x: (x[0] if isinstance(x[0], (int, float)) else 0, x[1])):
+            f.write(rows[k] + "\n")
+    os.replace(tmp, path_new)
+    return len(rows) - have
+
+
+def _mg_merge_lt(path_new, path_old):
+    """data/_lt/*.json: برای هر کلید [آخرین، اولین، تعداد] → آخرین=max، اولین=min، تعداد=max. ساختار ناشناخته دست نمی‌خورد."""
+    try:
+        a = json.load(open(path_new, encoding="utf-8"))
+        b = json.load(open(path_old, encoding="utf-8"))
+    except Exception:
+        return 0
+    if not isinstance(a, dict) or not isinstance(b, dict):
+        return 0
+    ch = 0
+    for k, v in b.items():
+        if k not in a:
+            a[k] = v
+            ch += 1
+            continue
+        x = a[k]
+        if (isinstance(x, list) and isinstance(v, list) and len(x) == 3 and len(v) == 3
+                and all(isinstance(z, (int, float)) for z in x + v)):
+            m = [max(x[0], v[0]), min(x[1], v[1]), max(x[2], v[2])]
+            if m != x:
+                a[k] = m
+                ch += 1
+    if ch:
+        json.dump(a, open(path_new, "w", encoding="utf-8"), separators=(",", ":"))
+    return ch
+
+
+def _mg_git_copy(src, stats):
+    """مبدأ را shallow می‌گیرد و فایل‌ها را در پوشهٔ جاری ادغام می‌کند: فایل ناموجود ← کپی؛ data/**/*.jsonl ← اجتماع ردیف‌ها؛ data/_lt ← ادغام؛ بقیه (کد، workflow) فقط اگر نباشد."""
+    import tempfile, tarfile
+    url = os.environ.get("MIGRATE_GIT_URL") or ("https://github.com/%s.git" % src)
+    tmp = tempfile.mkdtemp(prefix="mg_")
+    try:
+        if _sh(["git", "init", "-q", tmp])[0] != 0:
+            return False
+        ok = False
+        for i in range(4):
+            rc, out = _sh(["git", "-C", tmp, "fetch", "--depth", "1", url, "HEAD"], 1800)
+            if rc == 0:
+                ok = True
+                break
+            log("migrate: git fetch شکست", out[-120:])
+            time.sleep(20 * (i + 1))
+        if not ok:
+            return False
+        tar_path = os.path.join(tmp, "src.tar")
+        if _sh(["git", "-C", tmp, "archive", "FETCH_HEAD", "-o", tar_path], 1800)[0] != 0:
+            return False
+        ex = os.path.join(tmp, "x")
+        os.makedirs(ex)
+        with tarfile.open(tar_path) as t:
+            t.extractall(ex)
+        os.remove(tar_path)
+        for root, _dirs, files in os.walk(ex):
+            for fn in files:
+                sp = os.path.join(root, fn)
+                rel = os.path.relpath(sp, ex).replace(os.sep, "/")
+                if rel.startswith("run/") or rel.startswith(".git/") or rel == ".github/workflows/migrate.yml" or rel in ("run-mode.txt",):
+                    stats["skipped"] += 1        # run/*.txt نباید در ریپوی جدید workflow را راه بیندازد
+                    continue
+                dp = rel
+                if not os.path.exists(dp):
+                    os.makedirs(os.path.dirname(dp) or ".", exist_ok=True)
+                    shutil.copy2(sp, dp)
+                    stats["copied"] += 1
+                elif rel.startswith("data/_lt/") and rel.endswith(".json"):
+                    stats["lt_keys_merged"] += _mg_merge_lt(dp, sp)
+                elif rel.startswith("data/") and rel.endswith(".jsonl") and not os.path.basename(rel).startswith("_"):
+                    stats["rows_added"] += _mg_merge_jsonl(dp, sp)
+                else:
+                    stats["kept_existing"] += 1
+        return True
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def _mg_release_job(dst, src_rel, a, new_tags, new_assets, lock, deadline, stats):
+    """یک فایل Release را از مبدأ می‌گیرد و در مقصد آپلود می‌کند. True = انجام شد یا لازم نبود."""
+    import tempfile
+    tag, name, size = src_rel["tag_name"], a["name"], a.get("size", 0)
+    if new_assets.get((tag, name)) == size:
+        return True
+    if time.time() > deadline:
+        return False
+    with lock:
+        if tag not in new_tags:
+            args = ["gh", "release", "create", tag, "--repo", dst, "--title", src_rel.get("name") or tag,
+                    "--notes", (src_rel.get("body") or "migrated"), "--latest=false"]
+            if src_rel.get("prerelease"):
+                args.append("--prerelease")
+            rc, out = _sh(args, 120)
+            if rc != 0 and _sh(["gh", "release", "view", tag, "--repo", dst])[0] != 0:
+                log("migrate: ساخت Release شکست", tag, out[-100:])
+                return False
+            new_tags.add(tag)
+    d = tempfile.mkdtemp(prefix="mgdl_")
+    try:
+        fp = os.path.join(d, name)
+        got = False
+        for i in range(5):
+            try:
+                with requests.get(a["browser_download_url"], headers=UA, stream=True, timeout=(30, 300)) as r:
+                    if r.status_code != 200:
+                        raise RuntimeError("HTTP %s" % r.status_code)
+                    with open(fp, "wb") as f:
+                        for chunk in r.iter_content(1 << 20):
+                            f.write(chunk)
+                if os.path.getsize(fp) == size:
+                    got = True
+                    break
+                log("migrate: اندازه نمی‌خواند", tag, name, os.path.getsize(fp), size)
+            except Exception as e:
+                log("migrate: دانلود شکست", tag, name, repr(e)[:100])
+            time.sleep(10 * (i + 1))
+        if not got:
+            return False
+        for i in range(6):
+            rc, out = _sh(["gh", "release", "upload", tag, fp, "--repo", dst, "--clobber"], 1500)
+            if rc == 0:
+                with lock:
+                    new_assets[(tag, name)] = size
+                    stats["uploaded"] += 1
+                    stats["uploaded_mb"] += size / 1048576.0
+                return True
+            low = out.lower()
+            log("migrate: آپلود شکست", tag, name, out[-100:].replace("\n", " "))
+            time.sleep(120 if ("rate" in low or "secondary" in low or "abuse" in low) else 15 * (i + 1))
+        return False
+    finally:
+        shutil.rmtree(d, ignore_errors=True)
+
+
+def migrate(argv=None):
+    argv = argv or []
+    raw = (argv[0] if argv else "") or os.environ.get("MIGRATE_FROM") or os.environ.get("URL") or "Farshidtbn/derivs-data"
+    parts = raw.replace(",", " ").split()
+    src = parts[0].strip().replace("https://github.com/", "").strip("/")
+    what = (argv[1] if len(argv) > 1 else (parts[1] if len(parts) > 1 else "all")).lower()
+    dst = os.environ.get("GITHUB_REPOSITORY", "")
+    if not dst:
+        print("GITHUB_REPOSITORY تنظیم نیست؛ این حالت باید روی Actions ریپوی جدید اجرا شود.")
+        return
+    if src.lower() == dst.lower():
+        print("مبدأ و مقصد یکی است؛ لغو شد.")
+        return
+    budget = float(os.environ.get("MIGRATE_MINUTES", "300"))
+    deadline = time.time() + budget * 60
+    workers = int(os.environ.get("MIGRATE_WORKERS", "3"))
+    log("migrate: مبدأ", src, "← مقصد", dst, "| بخش:", what, "| بودجهٔ زمان (دقیقه):", budget)
+    stats = {"copied": 0, "skipped": 0, "kept_existing": 0, "rows_added": 0, "lt_keys_merged": 0,
+             "uploaded": 0, "uploaded_mb": 0.0}
+    git_ok = None
+    if what in ("all", "git"):
+        git_ok = _mg_git_copy(src, stats)
+        log("migrate: بخش git", "موفق" if git_ok else "ناموفق", {k: stats[k] for k in ("copied", "skipped", "kept_existing", "rows_added", "lt_keys_merged")})
+    rel_complete, missing, mismatch, n_assets_src, n_rel_src = None, [], [], 0, 0
+    if what in ("all", "releases"):
+        src_rels = _mg_list_releases(src)
+        if src_rels is None:
+            log("migrate: فهرست Release مبدأ خوانده نشد (محدودیت API یا خطا)")
+            rel_complete = False
+            src_rels = []
+        dst_rels = _mg_list_releases(dst) or []
+        new_tags = set(x["tag_name"] for x in dst_rels)
+        new_assets = {}
+        for x in dst_rels:
+            for a in x.get("assets", []):
+                new_assets[(x["tag_name"], a["name"])] = a.get("size", 0)
+        n_rel_src = len(src_rels)
+        jobs = []
+        for x in src_rels:
+            for a in x.get("assets", []):
+                n_assets_src += 1
+                if new_assets.get((x["tag_name"], a["name"])) != a.get("size", 0):
+                    jobs.append((x, a))
+        # Release بدون فایل هم ساخته شود
+        empty = [x for x in src_rels if not x.get("assets") and x["tag_name"] not in new_tags]
+        log("migrate: Release مبدأ", n_rel_src, "| فایل مبدأ", n_assets_src, "| باقی‌مانده برای انتقال", len(jobs), "| Release خالی برای ساخت", len(empty))
+        lock = threading.Lock()
+        for x in empty:
+            if time.time() > deadline:
+                break
+            rc, _o = _sh(["gh", "release", "create", x["tag_name"], "--repo", dst, "--title", x.get("name") or x["tag_name"],
+                          "--notes", x.get("body") or "migrated", "--latest=false"], 120)
+            if rc == 0:
+                new_tags.add(x["tag_name"])
+        # فایل‌های کوچک‌تر اول؛ پیشرفت زودتر دیده می‌شود
+        jobs.sort(key=lambda j: j[1].get("size", 0))
+        done = [0]
+        def work(j):
+            ok = _mg_release_job(dst, j[0], j[1], new_tags, new_assets, lock, deadline, stats)
+            with lock:
+                done[0] += 1
+                if done[0] % 25 == 0:
+                    log("migrate: پیشرفت", done[0], "/", len(jobs), "| آپلود‌شده MB:", round(stats["uploaded_mb"]))
+            return ok
+        with ThreadPoolExecutor(max_workers=max(1, workers)) as ex:
+            list(ex.map(work, jobs))
+        # راستی‌آزمایی نهایی: مقصد را دوباره از API بخوان
+        dst_rels2 = _mg_list_releases(dst) or []
+        chk = {}
+        for x in dst_rels2:
+            for a in x.get("assets", []):
+                chk[(x["tag_name"], a["name"])] = a.get("size", 0)
+        tags2 = set(x["tag_name"] for x in dst_rels2)
+        for x in src_rels:
+            if x["tag_name"] not in tags2:
+                missing.append(x["tag_name"] + " (release)")
+            for a in x.get("assets", []):
+                k = (x["tag_name"], a["name"])
+                if k not in chk:
+                    missing.append("%s/%s" % k)
+                elif chk[k] != a.get("size", 0):
+                    mismatch.append("%s/%s" % k)
+        if rel_complete is None:
+            rel_complete = not missing and not mismatch
+    complete = (git_ok in (None, True)) and (rel_complete in (None, True))
+    rep = {"utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "source": src, "dest": dst, "what": what,
+           "git_ok": git_ok, "git": {k: stats[k] for k in ("copied", "skipped", "kept_existing", "rows_added", "lt_keys_merged")},
+           "releases_src": n_rel_src, "assets_src": n_assets_src, "assets_uploaded_this_run": stats["uploaded"],
+           "mb_uploaded_this_run": round(stats["uploaded_mb"]), "missing_count": len(missing), "mismatch_count": len(mismatch),
+           "missing_sample": missing[:100], "mismatch_sample": mismatch[:100],
+           "complete": bool(complete),
+           "note": "complete=true یعنی همهٔ Releaseها و فایل‌های مبدأ با همان نام و اندازه در مقصد هستند و بخش git ادغام شده. فقط آنچه تا همین لحظه در مبدأ بوده؛ بعد از توقف زنجیرهٔ مبدأ یک بار دیگر اجرا کنید."}
+    os.makedirs(DATA_DIR, exist_ok=True)
+    json.dump(rep, open(os.path.join(DATA_DIR, "_migration_report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(json.dumps(rep, ensure_ascii=False, indent=1)[:4000])
+    if not complete:
+        open(os.environ.get("MIGRATE_FLAG", "/tmp/migrate_more"), "w").write(src)   # workflow با دیدن این فایل خودش را دوباره صدا می‌زند
+
+
 MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision": vision,
          "binance": binance, "liq": liq, "coinmetrics": coinmetrics, "bgeometrics": bgeometrics,
          "ccdata": ccdata, "coinglass": coinglass, "kote": kote, "report": report,
@@ -4811,7 +5118,7 @@ MODES = {"coinalyze": coinalyze, "coinalyze-markets": coinalyze_markets, "vision
          "mempool": mempool, "defillama": defillama, "probe-count": probe_count, "tvdemo": tvdemo,
          "okx": okx, "webhtml": webhtml, "webocr": webocr, "mempool-extra": mempool_extra,
          "bybit": bybit, "snowflake": snowflake, "coinalyze-exchanges": coinalyze_exchanges,
-         "watchdog": watchdog, "labels": labels, "standby": standby, "blockchair": blockchair, "blockchain-info": blockchain_info, "coingecko": coingecko, "unlock-infer": unlock_infer, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download,
+         "watchdog": watchdog, "labels": labels, "standby": standby, "blockchair": blockchair, "blockchain-info": blockchain_info, "coingecko": coingecko, "unlock-infer": unlock_infer, "fill-gaps": fill_gaps_vision, "gate": gate, "spot": spot, "gap-sweep": gap_sweep, "ws-collect": ws_collect, "wsa": run_ws, "wsb": run_ws, "wstest": lambda _a=None: ws_collect(["3"]), "vision-bulk": vision_bulk, "bulk-download": bulk_download, "migrate": migrate,
          "coinalyze-fast": coinalyze_fast, "coinalyze-mid": coinalyze_mid, "coinalyze-slow": coinalyze_slow,
          "fast": run_fast, "slow": run_slow,
          "daily": run_daily, "all": run_all}
