@@ -1,1 +1,64 @@
-
+# مسیر در ریپوی جدید: .github/workflows/migrate.yml
+name: migrate
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: "ریپوی مبدأ (owner/repo) و اختیاری: releases یا git"
+        default: "Farshidtbn/derivs-data"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: migrate
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.MIGRATE_TOKEN || github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -U requests
+      - name: collector.py (اگر در ریپو نیست از مبدأ)
+        run: |
+          SRC=$(echo "${{ inputs.source }}" | awk '{print $1}')
+          [ -f collector.py ] || curl -fsSL "https://raw.githubusercontent.com/$SRC/main/collector.py" -o collector.py
+      - name: migrate
+        env:
+          GH_TOKEN: ${{ secrets.MIGRATE_TOKEN || github.token }}
+          MIGRATE_FROM: ${{ inputs.source }}
+          MIGRATE_MINUTES: "300"
+        run: python collector.py migrate
+      - name: commit (تکه‌تکه؛ هر پوشهٔ data جدا)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.MIGRATE_TOKEN || github.token }}
+        run: |
+          git config user.name "migrate-bot"
+          git config user.email "migrate-bot@users.noreply.github.com"
+          push() { for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && return 0; git rebase --abort 2>/dev/null; sleep $((RANDOM % 20 + 5)); done; return 1; }
+          # ۱) کد و workflow (بدون data)
+          git add -A -- . ':!data'
+          git diff --cached --quiet || { git commit -qm "migrate: code"; push || echo "PUSH FAILED code (برای workflow باید Secret به نام MIGRATE_TOKEN با دسترسی workflow باشد)"; }
+          # ۲) data: هر زیرپوشه جدا (محدودیت اندازهٔ push)
+          for d in data/*/ data/*.*; do
+            [ -e "$d" ] || continue
+            git add -- "$d"
+            git diff --cached --quiet || { git commit -qm "migrate: $d"; push || echo "PUSH FAILED $d"; }
+          done
+          git add -A data
+          git diff --cached --quiet || { git commit -qm "migrate: data rest"; push || true; }
+      - name: ادامه (اگر هنوز کار مانده)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.MIGRATE_TOKEN || github.token }}
+        run: |
+          if [ -f /tmp/migrate_more ]; then
+            sleep 20
+            gh workflow run migrate.yml --ref "${{ github.ref_name }}" -f "source=${{ inputs.source }}"
+          fi
