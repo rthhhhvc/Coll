@@ -119,10 +119,10 @@
   "source": "defillama"
  },
  "defillama:tvl_XO": {
-  "attempts": 12,
+  "attempts": 13,
   "detail": "HTTP 404",
   "first_seen": "2026-12-14 06:28",
-  "last_seen": "2026-12-24 13:09",
+  "last_seen": "2026-12-25 04:20",
   "source": "defillama"
  }
 }
