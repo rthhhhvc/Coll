@@ -1,13 +1,13 @@
-06:42:02 FAIL bgeometrics delta-cap 500 {"status":500,"code":"INTERNAL_ERROR","message":"An unexpected error occurred. Please try again later."}
-06:49:48 rate limited, sleeping 60 s
-06:50:48 rate limited, sleeping 60 s
-06:51:49 rate limited, sleeping 60 s
-06:52:50 rate limited, sleeping 60 s
-06:53:50 rate limited, sleeping 60 s
-06:54:51 rate limited, sleeping 60 s
-06:55:51 rate limited, sleeping 60 s
-06:56:52 rate limited, sleeping 60 s
-06:57:53 rate limited, sleeping 60 s
-06:58:53 rate limited, sleeping 60 s
-06:59:53 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
-06:59:53 bgeometrics finished, requests: 1
+18:25:17 FAIL bgeometrics delta-cap 500 {"status":500,"code":"INTERNAL_ERROR","message":"An unexpected error occurred. Please try again later."}
+18:33:02 rate limited, sleeping 60 s
+18:34:03 rate limited, sleeping 60 s
+18:35:03 rate limited, sleeping 60 s
+18:36:04 rate limited, sleeping 60 s
+18:37:04 rate limited, sleeping 60 s
+18:38:05 rate limited, sleeping 60 s
+18:39:05 rate limited, sleeping 60 s
+18:40:06 rate limited, sleeping 60 s
+18:41:06 rate limited, sleeping 60 s
+18:42:06 rate limited, sleeping 60 s
+18:43:06 BGeometrics: سقف ساعتی/روزانه پر شد؛ بقیه در اجرای بعدی
+18:43:06 bgeometrics finished, requests: 1
