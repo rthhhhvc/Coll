@@ -1,153 +1,83 @@
-04:30:33 watchdog: 57320 دیتاست پایش شد، 37410 فوری (≥0.35)، 19603 خطرناک (≥0.80)
-04:30:48 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=7.77 +0
-04:31:02 watchdog coinalyze ohlcv GUAUSDT_PERP.A 1min u=7.77 +0
-04:31:17 watchdog coinalyze open-interest GUAUSDT_PERP.A 1min u=7.77 +0
-04:31:31 watchdog coinalyze predicted-funding-rate GUAUSDT_PERP.A 1min u=7.77 +0
-04:31:44 watchdog coinalyze ohlcv 47.O 1min u=6.26 +192
-04:31:57 watchdog coinalyze ohlcv 15059.T 1min u=6.26 +1338
-04:32:10 watchdog coinalyze ohlcv 217.T 1min u=6.26 +295
-04:32:23 watchdog coinalyze ohlcv 1INCH_USDT.Y 1min u=6.26 +292
-04:32:36 watchdog coinalyze ohlcv 203.T 1min u=6.26 +881
-04:32:49 watchdog coinalyze ohlcv 22.O 1min u=6.26 +440
-04:33:02 watchdog coinalyze ohlcv 44.O 1min u=6.26 +190
-04:33:15 watchdog coinalyze ohlcv 52.O 1min u=6.26 +464
-04:33:28 watchdog coinalyze ohlcv 201.T 1min u=6.26 +1295
-04:33:41 watchdog coinalyze ohlcv 15796.T 1min u=6.26 +1545
-04:33:54 watchdog coinalyze ohlcv 19.T 1min u=6.26 +484
-04:34:07 watchdog coinalyze ohlcv 40.O 1min u=6.26 +404
-04:34:20 watchdog coinalyze ohlcv 45.O 1min u=6.26 +177
-04:34:32 watchdog coinalyze ohlcv 186.T 1min u=6.26 +343
-04:34:46 watchdog coinalyze ohlcv 4USDT.S 1min u=6.26 +914
-04:34:58 watchdog coinalyze ohlcv 18.O 1min u=6.25 +236
-04:35:12 watchdog coinalyze ohlcv 33.O 1min u=6.25 +1187
-04:35:24 watchdog coinalyze ohlcv 29.O 1min u=6.25 +542
-04:35:37 watchdog coinalyze ohlcv 40.T 1min u=6.25 +178
-04:35:50 watchdog coinalyze ohlcv AMZU_USDT.Y 1min u=6.25 +55
-04:36:03 watchdog coinalyze ohlcv 225.T 1min u=6.25 +1374
-04:36:16 watchdog coinalyze ohlcv 24.O 1min u=6.25 +260
-04:36:29 watchdog coinalyze ohlcv 15.O 1min u=6.25 +370
-04:36:41 watchdog coinalyze ohlcv 21.O 1min u=6.25 +357
-04:36:55 watchdog coinalyze ohlcv 226.T 1min u=6.25 +1008
-04:37:07 watchdog coinalyze ohlcv 2ZUSDT.S 1min u=6.25 +168
-04:37:21 watchdog coinalyze ohlcv 55.T 1min u=6.25 +1507
-04:37:34 watchdog coinalyze ohlcv 134.T 1min u=6.25 +1033
-04:37:48 watchdog coinalyze ohlcv 14072.T 1min u=6.25 +1510
-04:38:01 watchdog coinalyze ohlcv 179.T 1min u=6.25 +660
-04:38:14 watchdog coinalyze ohlcv 168.T 1min u=6.25 +1516
-04:38:28 watchdog coinalyze ohlcv 220.T 1min u=6.25 +1533
-04:38:40 watchdog coinalyze ohlcv 2Z_USDT.Y 1min u=6.25 +467
-04:38:54 watchdog coinalyze ohlcv 13.O 1min u=6.25 +1087
-04:39:07 watchdog coinalyze ohlcv 16.O 1min u=6.25 +588
-04:39:19 watchdog coinalyze ohlcv 190.T 1min u=6.25 +478
-04:39:33 watchdog coinalyze ohlcv 205.T 1min u=6.25 +1264
-04:39:46 watchdog coinalyze ohlcv 210.T 1min u=6.25 +1572
-04:39:59 watchdog coinalyze ohlcv 41.O 1min u=6.25 +168
-04:40:13 watchdog coinalyze ohlcv 5.T 1min u=6.25 +1523
-04:40:25 watchdog coinalyze ohlcv 50.O 1min u=6.25 +725
-04:40:38 watchdog coinalyze ohlcv 59.T 1min u=6.25 +605
-04:40:52 watchdog coinalyze ohlcv 17.T 1min u=6.25 +1550
-04:41:05 watchdog coinalyze ohlcv 177.T 1min u=6.25 +865
-04:41:19 watchdog coinalyze ohlcv 48.T 1min u=6.25 +1528
-04:41:32 watchdog coinalyze ohlcv 56.O 1min u=6.25 +1170
-04:41:46 watchdog coinalyze ohlcv 123.T 1min u=6.25 +1510
-04:41:59 watchdog coinalyze ohlcv 14073.T 1min u=6.25 +1523
-04:42:12 watchdog coinalyze ohlcv 146.T 1min u=6.25 +1193
-04:42:26 watchdog coinalyze ohlcv 156.T 1min u=6.25 +1513
-04:42:39 watchdog coinalyze ohlcv 214.T 1min u=6.25 +250
-04:42:51 watchdog coinalyze ohlcv 3.O 1min u=6.25 +460
-04:43:05 watchdog coinalyze ohlcv 41.T 1min u=6.25 +1356
-04:43:18 watchdog coinalyze ohlcv 49.O 1min u=6.25 +520
-04:43:31 watchdog coinalyze ohlcv 175.T 1min u=6.25 +1578
-04:43:45 watchdog coinalyze ohlcv 191.T 1min u=6.25 +1315
-04:43:58 watchdog coinalyze ohlcv 199.T 1min u=6.25 +1578
-04:44:12 watchdog coinalyze ohlcv 2.O 1min u=6.25 +991
-04:44:25 watchdog coinalyze ohlcv 211.T 1min u=6.25 +824
-04:44:38 watchdog coinalyze ohlcv 31.T 1min u=6.25 +1531
-04:44:52 watchdog coinalyze ohlcv 36.T 1min u=6.25 +1293
-04:45:05 watchdog coinalyze ohlcv 46.O 1min u=6.25 +610
-04:45:18 watchdog coinalyze ohlcv 48.O 1min u=6.25 +488
-04:45:31 watchdog coinalyze ohlcv 147.T 1min u=6.24 +938
-04:45:45 watchdog coinalyze ohlcv 14793.T 1min u=6.24 +1509
-04:45:58 watchdog coinalyze ohlcv 17.O 1min u=6.24 +822
-04:46:10 watchdog coinalyze ohlcv 171.T 1min u=6.24 +278
-04:46:24 watchdog coinalyze ohlcv 187.T 1min u=6.24 +1538
-04:46:37 watchdog coinalyze ohlcv 34.O 1min u=6.24 +1570
-04:46:51 watchdog coinalyze ohlcv 35.T 1min u=6.24 +1648
-04:47:04 watchdog coinalyze ohlcv 39.O 1min u=6.24 +604
-04:47:17 watchdog coinalyze ohlcv 13.T 1min u=6.24 +1591
-04:47:31 watchdog coinalyze ohlcv 136.T 1min u=6.24 +1506
-04:47:44 watchdog coinalyze ohlcv 153.T 1min u=6.24 +435
-04:47:58 watchdog coinalyze ohlcv 165.T 1min u=6.24 +1600
-04:48:11 watchdog coinalyze ohlcv 166.T 1min u=6.24 +1556
-04:48:25 watchdog coinalyze ohlcv 174.T 1min u=6.24 +1535
-04:48:38 watchdog coinalyze ohlcv 207.T 1min u=6.24 +524
-04:48:52 watchdog coinalyze ohlcv 21.T 1min u=6.24 +1538
-04:49:05 watchdog coinalyze ohlcv 228.T 1min u=6.24 +1512
-04:49:19 watchdog coinalyze ohlcv 34.T 1min u=6.24 +1512
-04:49:32 watchdog coinalyze ohlcv 37.O 1min u=6.24 +821
-04:49:45 watchdog coinalyze ohlcv 42.T 1min u=6.24 +702
-04:49:58 watchdog coinalyze ohlcv 5.O 1min u=6.24 +1064
-04:50:11 watchdog coinalyze ohlcv 56.T 1min u=6.24 +653
-04:50:25 watchdog coinalyze funding-rate 147.T 1min u=6.24 +1737
-04:50:38 watchdog coinalyze funding-rate 14793.T 1min u=6.24 +1737
-04:50:52 watchdog coinalyze funding-rate 14794.T 1min u=6.24 +1736
-04:51:05 watchdog coinalyze funding-rate 14795.T 1min u=6.24 +1737
-04:51:18 watchdog coinalyze funding-rate 14796.T 1min u=6.24 +1736
-04:51:31 watchdog coinalyze funding-rate 149.T 1min u=6.24 +1737
-04:51:45 watchdog coinalyze funding-rate 15.O 1min u=6.24 +1737
-04:51:58 watchdog coinalyze funding-rate 15.T 1min u=6.24 +1737
-04:52:11 watchdog coinalyze funding-rate 15059.T 1min u=6.24 +1737
-04:52:24 watchdog coinalyze funding-rate 151.T 1min u=6.24 +1735
-04:52:37 watchdog coinalyze funding-rate 153.T 1min u=6.24 +1737
-04:52:51 watchdog coinalyze funding-rate 156.T 1min u=6.24 +1736
-04:53:04 watchdog coinalyze funding-rate 15796.T 1min u=6.24 +1734
-04:53:17 watchdog coinalyze funding-rate 158.T 1min u=6.24 +1737
-04:53:30 watchdog coinalyze funding-rate 159.T 1min u=6.24 +1734
-04:53:43 watchdog coinalyze funding-rate 16.O 1min u=6.24 +1735
-04:53:57 watchdog coinalyze funding-rate 16.T 1min u=6.24 +1735
-04:54:10 watchdog coinalyze funding-rate 163.T 1min u=6.24 +1734
-04:54:23 watchdog coinalyze funding-rate 164.T 1min u=6.24 +1737
-04:54:36 watchdog coinalyze funding-rate 165.T 1min u=6.24 +1738
-04:54:48 rate limited, sleeping 4 s
-04:54:55 watchdog coinalyze funding-rate 166.T 1min u=6.24 +1736
-04:55:02 rate limited, sleeping 50 s
-04:55:52 rate limited, sleeping 0 s
-04:56:02 rate limited, sleeping 56 s
-04:57:00 watchdog coinalyze funding-rate 167.T 1min u=6.24 +1737
-04:57:07 rate limited, sleeping 50 s
-04:57:57 rate limited, sleeping 0 s
-04:58:07 rate limited, sleeping 56 s
-04:59:05 watchdog coinalyze funding-rate 168.T 1min u=6.24 +1736
-04:59:10 rate limited, sleeping 52 s
-05:00:02 rate limited, sleeping 0 s
-05:00:11 rate limited, sleeping 56 s
-05:01:08 rate limited, sleeping 0 s
-05:01:17 watchdog coinalyze funding-rate 17.O 1min u=6.24 +1738
-05:01:17 rate limited, sleeping 55 s
-05:02:18 rate limited, sleeping 54 s
-05:03:12 rate limited, sleeping 0 s
-05:03:21 rate limited, sleeping 56 s
-05:04:21 watchdog coinalyze funding-rate 17.T 1min u=6.24 +1733
-05:04:27 rate limited, sleeping 50 s
-05:05:17 rate limited, sleeping 0 s
-05:05:24 rate limited, sleeping 57 s
-05:06:21 rate limited, sleeping 0 s
-05:06:30 rate limited, sleeping 55 s
-05:07:26 rate limited, sleeping 0 s
-05:07:33 watchdog coinalyze funding-rate 171.T 1min u=6.24 +1736
-05:07:33 rate limited, sleeping 57 s
-05:08:30 rate limited, sleeping 0 s
-05:08:35 rate limited, sleeping 55 s
-05:09:30 rate limited, sleeping 0 s
-05:09:41 rate limited, sleeping 54 s
-05:10:35 rate limited, sleeping 0 s
-05:10:42 rate limited, sleeping 58 s
-05:11:42 rate limited, sleeping 57 s
-05:12:40 rate limited, sleeping 0 s
-05:12:45 rate limited, sleeping 55 s
-05:13:40 rate limited, sleeping 0 s
-05:13:47 rate limited, sleeping 57 s
-05:14:45 rate limited, sleeping 0 s
-05:14:50 rate limited, sleeping 55 s
-05:15:45 rate limited, sleeping 0 s
-05:15:52 watchdog coinalyze funding-rate 174.T 1min u=6.24 +1734
+05:30:01 watchdog: 57320 دیتاست پایش شد، 37350 فوری (≥0.35)، 19497 خطرناک (≥0.80)
+05:30:01 rate limited, sleeping 48 s
+05:30:56 rate limited, sleeping 52 s
+05:31:48 rate limited, sleeping 0 s
+05:31:53 rate limited, sleeping 55 s
+05:32:49 rate limited, sleeping 0 s
+05:32:54 rate limited, sleeping 55 s
+05:33:49 rate limited, sleeping 0 s
+05:33:56 rate limited, sleeping 57 s
+05:34:53 rate limited, sleeping 0 s
+05:34:58 rate limited, sleeping 55 s
+05:35:53 rate limited, sleeping 0 s
+05:35:58 rate limited, sleeping 55 s
+05:36:54 rate limited, sleeping 0 s
+05:37:02 rate limited, sleeping 56 s
+05:37:58 rate limited, sleeping 0 s
+05:38:04 rate limited, sleeping 55 s
+05:38:59 rate limited, sleeping 0 s
+05:39:05 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=7.81 +0
+05:39:07 rate limited, sleeping 56 s
+05:40:04 rate limited, sleeping 0 s
+05:40:12 rate limited, sleeping 56 s
+05:41:08 rate limited, sleeping 0 s
+05:41:15 rate limited, sleeping 57 s
+05:42:12 rate limited, sleeping 0 s
+05:42:18 rate limited, sleeping 55 s
+05:43:13 rate limited, sleeping 0 s
+05:43:21 rate limited, sleeping 56 s
+05:44:18 rate limited, sleeping 0 s
+05:44:24 rate limited, sleeping 58 s
+05:45:24 watchdog coinalyze ohlcv GUAUSDT_PERP.A 1min u=7.81 +0
+05:45:26 rate limited, sleeping 56 s
+05:46:22 rate limited, sleeping 0 s
+05:46:27 rate limited, sleeping 55 s
+05:47:23 rate limited, sleeping 0 s
+05:47:29 rate limited, sleeping 57 s
+05:48:27 rate limited, sleeping 0 s
+05:48:32 rate limited, sleeping 55 s
+05:49:27 rate limited, sleeping 0 s
+05:49:36 rate limited, sleeping 56 s
+05:50:32 rate limited, sleeping 0 s
+05:50:39 rate limited, sleeping 57 s
+05:51:36 rate limited, sleeping 0 s
+05:51:41 rate limited, sleeping 55 s
+05:52:36 rate limited, sleeping 0 s
+05:52:45 rate limited, sleeping 56 s
+05:53:41 rate limited, sleeping 0 s
+05:53:46 rate limited, sleeping 55 s
+05:54:41 rate limited, sleeping 0 s
+05:54:48 watchdog coinalyze open-interest GUAUSDT_PERP.A 1min u=7.81 +0
+05:54:48 rate limited, sleeping 57 s
+05:55:45 rate limited, sleeping 0 s
+05:55:50 rate limited, sleeping 55 s
+05:56:46 rate limited, sleeping 0 s
+05:56:54 rate limited, sleeping 56 s
+05:57:50 rate limited, sleeping 0 s
+05:57:59 rate limited, sleeping 56 s
+05:58:55 rate limited, sleeping 0 s
+05:59:04 rate limited, sleeping 56 s
+06:00:00 rate limited, sleeping 0 s
+06:00:09 watchdog coinalyze predicted-funding-rate GUAUSDT_PERP.A 1min u=7.81 +0
+06:00:09 rate limited, sleeping 55 s
+06:01:04 rate limited, sleeping 0 s
+06:01:15 rate limited, sleeping 54 s
+06:02:09 rate limited, sleeping 0 s
+06:02:18 rate limited, sleeping 56 s
+06:03:14 rate limited, sleeping 0 s
+06:03:21 rate limited, sleeping 57 s
+06:04:18 rate limited, sleeping 0 s
+06:04:23 rate limited, sleeping 55 s
+06:05:18 rate limited, sleeping 0 s
+06:05:25 watchdog coinalyze funding-rate 175.T 1min u=6.28 +1796
+06:05:27 rate limited, sleeping 56 s
+06:06:23 rate limited, sleeping 0 s
+06:06:32 rate limited, sleeping 56 s
+06:07:28 rate limited, sleeping 0 s
+06:07:37 rate limited, sleeping 56 s
+06:08:33 rate limited, sleeping 0 s
+06:08:40 rate limited, sleeping 57 s
+06:09:37 rate limited, sleeping 0 s
+06:09:42 rate limited, sleeping 55 s
+06:10:37 rate limited, sleeping 0 s
+06:10:44 watchdog coinalyze funding-rate 176.T 1min u=6.28 +1794
