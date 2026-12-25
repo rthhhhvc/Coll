@@ -3,8 +3,8 @@
  "chains_tvl": 0,
  "stablecoin_chain": 0,
  "stablecoin_asset": 0,
- "protocols_listed": 9352,
- "protocol_tvl": 18746,
+ "protocols_listed": 9355,
+ "protocol_tvl": 3558,
  "overview_dexs": 0,
  "overview_fees": 0,
  "overview_options": 0,
@@ -13,5 +13,5 @@
  "errors": [
   "tvl_XO: HTTP 404"
  ],
- "utc": "2026-12-25 17:50"
+ "utc": "2026-12-25 23:06"
 }
