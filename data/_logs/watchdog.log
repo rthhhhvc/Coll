@@ -1,101 +1,191 @@
-01:43:08 watchdog: 57320 دیتاست پایش شد، 37511 فوری (≥0.35)، 18433 خطرناک (≥0.80)
-01:43:08 rate limited, sleeping 47 s
-01:43:55 rate limited, sleeping 0 s
-01:44:03 rate limited, sleeping 57 s
-01:45:00 rate limited, sleeping 0 s
-01:45:07 rate limited, sleeping 57 s
-01:46:13 rate limited, sleeping 51 s
-01:47:06 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=7.65 +0
-01:47:12 rate limited, sleeping 52 s
-01:48:04 rate limited, sleeping 0 s
-01:48:09 rate limited, sleeping 55 s
-01:49:04 rate limited, sleeping 0 s
-01:49:09 rate limited, sleeping 55 s
-01:50:05 rate limited, sleeping 0 s
-01:50:12 rate limited, sleeping 57 s
-01:51:09 rate limited, sleeping 0 s
-01:51:16 rate limited, sleeping 58 s
-01:52:19 watchdog coinalyze ohlcv GUAUSDT_PERP.A 1min u=7.65 +0
-01:52:21 rate limited, sleeping 52 s
-01:53:13 rate limited, sleeping 0 s
-01:53:22 rate limited, sleeping 56 s
-01:54:18 rate limited, sleeping 0 s
-01:54:25 rate limited, sleeping 57 s
-01:55:22 rate limited, sleeping 0 s
-01:55:31 rate limited, sleeping 55 s
-01:56:26 rate limited, sleeping 0 s
-01:56:35 watchdog coinalyze open-interest GUAUSDT_PERP.A 1min u=7.65 +0
-01:56:35 rate limited, sleeping 56 s
-01:57:31 rate limited, sleeping 0 s
-01:57:37 rate limited, sleeping 54 s
-01:58:31 rate limited, sleeping 0 s
-01:58:40 rate limited, sleeping 56 s
-01:59:36 rate limited, sleeping 0 s
-01:59:44 rate limited, sleeping 56 s
-02:00:48 watchdog coinalyze predicted-funding-rate GUAUSDT_PERP.A 1min u=7.65 +0
-02:00:50 rate limited, sleeping 51 s
-02:01:48 rate limited, sleeping 52 s
-02:02:40 rate limited, sleeping 0 s
-02:02:45 rate limited, sleeping 55 s
-02:03:40 rate limited, sleeping 0 s
-02:03:49 watchdog coinalyze ohlcv CARR_USDT.Y 1min u=6.29 +8
-02:03:49 rate limited, sleeping 56 s
-02:04:45 rate limited, sleeping 0 s
-02:04:54 rate limited, sleeping 56 s
-02:05:58 rate limited, sleeping 52 s
-02:06:50 rate limited, sleeping 0 s
-02:06:56 watchdog coinalyze ohlcv 183.T 1min u=6.28 +543
-02:06:58 rate limited, sleeping 56 s
-02:08:02 rate limited, sleeping 52 s
-02:08:54 rate limited, sleeping 0 s
-02:09:03 watchdog coinalyze ohlcv 151.T 1min u=6.27 +1162
-02:09:03 rate limited, sleeping 56 s
-02:10:06 rate limited, sleeping 52 s
-02:10:59 rate limited, sleeping 0 s
-02:11:07 rate limited, sleeping 56 s
-02:12:04 rate limited, sleeping 0 s
-02:12:10 watchdog coinalyze ohlcv 233.T 1min u=6.24 +225
-02:12:12 rate limited, sleeping 56 s
-02:13:08 rate limited, sleeping 0 s
-02:13:17 rate limited, sleeping 56 s
-02:14:13 rate limited, sleeping 0 s
-02:14:20 rate limited, sleeping 57 s
-02:15:18 rate limited, sleeping 0 s
-02:15:28 watchdog coinalyze ohlcv HOLOUSDT.S 1min u=6.24 +3
-02:15:41 watchdog coinalyze ohlcv 130.T 1min u=6.22 +84
-02:15:53 watchdog coinalyze ohlcv 23.T 1min u=6.21 +911
-02:15:57 rate limited, sleeping 25 s
-02:16:22 rate limited, sleeping 0 s
-02:16:36 watchdog coinalyze ohlcv GTLB_USDT.Y 1min u=6.21 +51
-02:16:49 watchdog coinalyze ohlcv AGG_USDT.Y 1min u=6.20 +29
-02:17:01 watchdog coinalyze ohlcv ITUB_USDT.Y 1min u=6.20 +31
-02:17:14 watchdog coinalyze ohlcv 33.T 1min u=6.20 +288
-02:17:26 watchdog coinalyze ohlcv GFS_USDT.Y 1min u=6.19 +16
-02:17:39 watchdog coinalyze ohlcv BWXT_USDT.Y 1min u=6.19 +22
-02:17:51 watchdog coinalyze ohlcv 20.T 1min u=6.19 +140
-02:18:04 watchdog coinalyze ohlcv 218.T 1min u=6.18 +50
-02:18:16 watchdog coinalyze ohlcv CPNG_USDT.Y 1min u=6.18 +19
-02:18:29 watchdog coinalyze ohlcv FII_USDT.Y 1min u=6.18 +62
-02:18:41 watchdog coinalyze ohlcv 59.O 1min u=6.17 +298
-02:18:54 watchdog coinalyze ohlcv 47.T 1min u=6.17 +1570
-02:19:07 watchdog coinalyze ohlcv 52.T 1min u=6.17 +521
-02:19:19 watchdog coinalyze ohlcv CSOPSKHYNIX2LUSDT.S 1min u=6.17 +8
-02:19:32 watchdog coinalyze ohlcv 176.T 1min u=6.17 +426
-02:19:45 watchdog coinalyze ohlcv 212.T 1min u=6.17 +1054
-02:19:57 watchdog coinalyze ohlcv 26.O 1min u=6.17 +318
-02:20:10 watchdog coinalyze ohlcv 127.T 1min u=6.16 +569
-02:20:23 watchdog coinalyze ohlcv 43.O 1min u=6.16 +916
-02:20:35 watchdog coinalyze ohlcv 20.O 1min u=6.16 +394
-02:20:47 watchdog coinalyze ohlcv 23.O 1min u=6.16 +363
-02:21:00 watchdog coinalyze ohlcv 44.T 1min u=6.16 +392
-02:21:12 watchdog coinalyze ohlcv JCI_USDT.Y 1min u=6.16 +10
-02:21:25 watchdog coinalyze ohlcv 36.O 1min u=6.16 +188
-02:21:37 watchdog coinalyze ohlcv 25.O 1min u=6.16 +194
-02:21:50 watchdog coinalyze ohlcv 35.O 1min u=6.16 +733
-02:22:03 watchdog coinalyze ohlcv 4_USDT.Y 1min u=6.16 +1567
-02:22:16 watchdog coinalyze ohlcv 27.O 1min u=6.16 +72
-02:22:29 watchdog coinalyze ohlcv 196.T 1min u=6.15 +894
-02:22:41 watchdog coinalyze ohlcv 14794.T 1min u=6.15 +555
-02:22:54 watchdog coinalyze ohlcv 14796.T 1min u=6.15 +994
-02:23:06 watchdog coinalyze ohlcv CSX_USDT.Y 1min u=6.15 +9
-02:23:19 watchdog coinalyze ohlcv 55.O 1min u=6.15 +457
+03:23:34 watchdog: 57320 دیتاست پایش شد، 37494 فوری (≥0.35)، 19796 خطرناک (≥0.80)
+03:23:48 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=7.72 +0
+03:24:02 watchdog coinalyze ohlcv GUAUSDT_PERP.A 1min u=7.72 +0
+03:24:16 watchdog coinalyze open-interest GUAUSDT_PERP.A 1min u=7.72 +0
+03:24:30 watchdog coinalyze predicted-funding-rate GUAUSDT_PERP.A 1min u=7.72 +0
+03:24:42 watchdog coinalyze ohlcv 47.O 1min u=6.22 +192
+03:24:55 watchdog coinalyze ohlcv 15059.T 1min u=6.22 +1337
+03:25:07 watchdog coinalyze ohlcv 217.T 1min u=6.22 +292
+03:25:20 watchdog coinalyze ohlcv 1INCH_USDT.Y 1min u=6.21 +291
+03:25:32 watchdog coinalyze ohlcv 203.T 1min u=6.21 +876
+03:25:45 watchdog coinalyze ohlcv 22.O 1min u=6.21 +437
+03:25:57 watchdog coinalyze ohlcv 44.O 1min u=6.21 +190
+03:26:10 watchdog coinalyze ohlcv 52.O 1min u=6.21 +461
+03:26:23 watchdog coinalyze ohlcv 201.T 1min u=6.21 +1266
+03:26:36 watchdog coinalyze ohlcv 15796.T 1min u=6.21 +1534
+03:26:48 watchdog coinalyze ohlcv 19.T 1min u=6.21 +484
+03:27:01 watchdog coinalyze ohlcv 40.O 1min u=6.21 +392
+03:27:13 watchdog coinalyze ohlcv 45.O 1min u=6.21 +177
+03:27:25 watchdog coinalyze ohlcv 186.T 1min u=6.21 +342
+03:27:38 watchdog coinalyze ohlcv 4USDT.S 1min u=6.21 +870
+03:27:50 watchdog coinalyze ohlcv 18.O 1min u=6.21 +236
+03:28:03 watchdog coinalyze ohlcv 33.O 1min u=6.21 +1183
+03:28:15 watchdog coinalyze ohlcv 29.O 1min u=6.21 +515
+03:28:27 watchdog coinalyze ohlcv 40.T 1min u=6.21 +178
+03:28:40 watchdog coinalyze ohlcv AMZU_USDT.Y 1min u=6.21 +55
+03:28:52 watchdog coinalyze ohlcv 225.T 1min u=6.21 +1368
+03:29:05 watchdog coinalyze ohlcv 24.O 1min u=6.21 +258
+03:29:17 watchdog coinalyze ohlcv 15.O 1min u=6.21 +370
+03:29:29 watchdog coinalyze ohlcv 21.O 1min u=6.21 +357
+03:29:42 watchdog coinalyze ohlcv 226.T 1min u=6.21 +988
+03:29:54 watchdog coinalyze ohlcv 2ZUSDT.S 1min u=6.21 +167
+03:30:07 watchdog coinalyze ohlcv 55.T 1min u=6.21 +1506
+03:30:20 watchdog coinalyze ohlcv 134.T 1min u=6.20 +1022
+03:30:33 watchdog coinalyze ohlcv 14072.T 1min u=6.20 +1508
+03:30:45 watchdog coinalyze ohlcv 179.T 1min u=6.20 +650
+03:30:58 watchdog coinalyze ohlcv 168.T 1min u=6.20 +1510
+03:31:11 watchdog coinalyze ohlcv 220.T 1min u=6.20 +1505
+03:31:23 watchdog coinalyze ohlcv 2Z_USDT.Y 1min u=6.20 +466
+03:31:36 watchdog coinalyze ohlcv 13.O 1min u=6.20 +1082
+03:31:48 watchdog coinalyze ohlcv 16.O 1min u=6.20 +588
+03:32:01 watchdog coinalyze ohlcv 190.T 1min u=6.20 +477
+03:32:14 watchdog coinalyze ohlcv 205.T 1min u=6.20 +1259
+03:32:27 watchdog coinalyze ohlcv 210.T 1min u=6.20 +1546
+03:32:39 watchdog coinalyze ohlcv 41.O 1min u=6.20 +168
+03:32:52 watchdog coinalyze ohlcv 5.T 1min u=6.20 +1518
+03:33:04 watchdog coinalyze ohlcv 50.O 1min u=6.20 +723
+03:33:17 watchdog coinalyze ohlcv 59.T 1min u=6.20 +604
+03:33:29 watchdog coinalyze ohlcv 17.T 1min u=6.20 +1548
+03:33:42 watchdog coinalyze ohlcv 177.T 1min u=6.20 +863
+03:33:55 watchdog coinalyze ohlcv 48.T 1min u=6.20 +1523
+03:34:08 watchdog coinalyze ohlcv 56.O 1min u=6.20 +1165
+03:34:21 watchdog coinalyze ohlcv 123.T 1min u=6.20 +1510
+03:34:33 watchdog coinalyze ohlcv 14073.T 1min u=6.20 +1515
+03:34:46 watchdog coinalyze ohlcv 146.T 1min u=6.20 +1190
+03:34:59 watchdog coinalyze ohlcv 156.T 1min u=6.20 +1509
+03:35:11 watchdog coinalyze ohlcv 214.T 1min u=6.20 +250
+03:35:24 watchdog coinalyze ohlcv 3.O 1min u=6.20 +460
+03:35:36 watchdog coinalyze ohlcv 41.T 1min u=6.20 +1352
+03:35:49 watchdog coinalyze ohlcv 49.O 1min u=6.20 +520
+03:36:02 watchdog coinalyze ohlcv 175.T 1min u=6.20 +1563
+03:36:15 watchdog coinalyze ohlcv 191.T 1min u=6.20 +1314
+03:36:27 watchdog coinalyze ohlcv 199.T 1min u=6.20 +1556
+03:36:40 watchdog coinalyze ohlcv 2.O 1min u=6.20 +991
+03:36:53 watchdog coinalyze ohlcv 211.T 1min u=6.20 +820
+03:37:06 watchdog coinalyze ohlcv 31.T 1min u=6.20 +1523
+03:37:19 watchdog coinalyze ohlcv 36.T 1min u=6.20 +1286
+03:37:31 watchdog coinalyze ohlcv 46.O 1min u=6.20 +605
+03:37:44 watchdog coinalyze ohlcv 48.O 1min u=6.20 +488
+03:37:56 watchdog coinalyze ohlcv 147.T 1min u=6.20 +930
+03:38:09 watchdog coinalyze ohlcv 14793.T 1min u=6.20 +1506
+03:38:22 watchdog coinalyze ohlcv 17.O 1min u=6.20 +818
+03:38:34 watchdog coinalyze ohlcv 171.T 1min u=6.20 +278
+03:38:47 watchdog coinalyze ohlcv 187.T 1min u=6.20 +1534
+03:39:00 watchdog coinalyze ohlcv 34.O 1min u=6.20 +1553
+03:39:13 watchdog coinalyze ohlcv 35.T 1min u=6.20 +1602
+03:39:25 watchdog coinalyze ohlcv 39.O 1min u=6.20 +571
+03:39:38 watchdog coinalyze ohlcv 13.T 1min u=6.20 +1576
+03:39:51 watchdog coinalyze ohlcv 136.T 1min u=6.20 +1503
+03:40:03 watchdog coinalyze ohlcv 153.T 1min u=6.20 +434
+03:40:16 watchdog coinalyze ohlcv 165.T 1min u=6.20 +1575
+03:40:29 watchdog coinalyze ohlcv 166.T 1min u=6.20 +1540
+03:40:42 watchdog coinalyze ohlcv 174.T 1min u=6.20 +1531
+03:40:54 watchdog coinalyze ohlcv 207.T 1min u=6.20 +524
+03:41:07 watchdog coinalyze ohlcv 21.T 1min u=6.20 +1532
+03:41:20 watchdog coinalyze ohlcv 228.T 1min u=6.20 +1510
+03:41:33 watchdog coinalyze ohlcv 34.T 1min u=6.20 +1512
+03:41:46 watchdog coinalyze ohlcv 37.O 1min u=6.20 +820
+03:41:58 watchdog coinalyze ohlcv 42.T 1min u=6.20 +699
+03:42:11 watchdog coinalyze ohlcv 5.O 1min u=6.20 +1064
+03:42:23 watchdog coinalyze ohlcv 56.T 1min u=6.20 +649
+03:42:36 watchdog coinalyze funding-rate 147.T 1min u=6.20 +1670
+03:42:49 watchdog coinalyze funding-rate 14793.T 1min u=6.20 +1670
+03:43:01 watchdog coinalyze funding-rate 14794.T 1min u=6.20 +1669
+03:43:14 watchdog coinalyze funding-rate 14795.T 1min u=6.20 +1670
+03:43:26 watchdog coinalyze funding-rate 14796.T 1min u=6.20 +1669
+03:43:39 watchdog coinalyze funding-rate 149.T 1min u=6.20 +1670
+03:43:52 watchdog coinalyze funding-rate 15.O 1min u=6.20 +1670
+03:44:04 watchdog coinalyze funding-rate 15.T 1min u=6.20 +1670
+03:44:17 watchdog coinalyze funding-rate 15059.T 1min u=6.20 +1670
+03:44:30 watchdog coinalyze funding-rate 151.T 1min u=6.20 +1668
+03:44:42 watchdog coinalyze funding-rate 153.T 1min u=6.20 +1670
+03:44:55 watchdog coinalyze funding-rate 156.T 1min u=6.20 +1669
+03:45:08 watchdog coinalyze funding-rate 15796.T 1min u=6.20 +1667
+03:45:20 watchdog coinalyze funding-rate 158.T 1min u=6.20 +1670
+03:45:33 watchdog coinalyze funding-rate 159.T 1min u=6.20 +1667
+03:45:46 watchdog coinalyze funding-rate 16.O 1min u=6.20 +1668
+03:45:58 watchdog coinalyze funding-rate 16.T 1min u=6.20 +1668
+03:46:11 watchdog coinalyze funding-rate 163.T 1min u=6.20 +1667
+03:46:24 watchdog coinalyze funding-rate 164.T 1min u=6.20 +1670
+03:46:36 watchdog coinalyze funding-rate 165.T 1min u=6.20 +1671
+03:46:49 watchdog coinalyze funding-rate 166.T 1min u=6.20 +1669
+03:47:02 watchdog coinalyze funding-rate 167.T 1min u=6.20 +1670
+03:47:14 watchdog coinalyze funding-rate 168.T 1min u=6.20 +1669
+03:47:27 watchdog coinalyze funding-rate 17.O 1min u=6.20 +1671
+03:47:40 watchdog coinalyze funding-rate 17.T 1min u=6.20 +1666
+03:47:52 watchdog coinalyze funding-rate 171.T 1min u=6.20 +1669
+03:48:05 watchdog coinalyze funding-rate 174.T 1min u=6.20 +1667
+03:48:18 watchdog coinalyze funding-rate 175.T 1min u=6.20 +1669
+03:48:30 watchdog coinalyze funding-rate 176.T 1min u=6.20 +1667
+03:48:43 watchdog coinalyze funding-rate 177.T 1min u=6.20 +1670
+03:48:56 watchdog coinalyze funding-rate 178.T 1min u=6.20 +1671
+03:49:08 watchdog coinalyze funding-rate 179.T 1min u=6.20 +1668
+03:49:21 watchdog coinalyze funding-rate 18.O 1min u=6.20 +1668
+03:49:34 watchdog coinalyze funding-rate 18.T 1min u=6.20 +1668
+03:49:46 watchdog coinalyze funding-rate 182.T 1min u=6.20 +1667
+03:49:59 watchdog coinalyze funding-rate 183.T 1min u=6.20 +1669
+03:50:12 watchdog coinalyze funding-rate 185.T 1min u=6.20 +1670
+03:50:24 watchdog coinalyze funding-rate 186.T 1min u=6.20 +1670
+03:50:37 watchdog coinalyze funding-rate 187.T 1min u=6.20 +1667
+03:50:50 watchdog coinalyze funding-rate 188.T 1min u=6.20 +1668
+03:51:02 watchdog coinalyze funding-rate 189.T 1min u=6.20 +1669
+03:51:15 watchdog coinalyze funding-rate 19.O 1min u=6.20 +1667
+03:51:28 watchdog coinalyze funding-rate 19.T 1min u=6.20 +1667
+03:51:40 watchdog coinalyze funding-rate 190.T 1min u=6.20 +1667
+03:51:53 watchdog coinalyze funding-rate 191.T 1min u=6.20 +1670
+03:52:05 watchdog coinalyze funding-rate 192.T 1min u=6.20 +1667
+03:52:18 watchdog coinalyze funding-rate 194.T 1min u=6.20 +1670
+03:52:31 watchdog coinalyze funding-rate 195.T 1min u=6.20 +1671
+03:52:43 watchdog coinalyze funding-rate 196.T 1min u=6.20 +1668
+03:52:56 watchdog coinalyze funding-rate 197.T 1min u=6.20 +1668
+03:53:09 watchdog coinalyze funding-rate 199.T 1min u=6.20 +1667
+03:53:21 watchdog coinalyze funding-rate 1INCHUSDT.6 1min u=6.20 +1670
+03:53:34 watchdog coinalyze funding-rate 1INCHUSDT_PERP.3 1min u=6.20 +1669
+03:53:47 watchdog coinalyze funding-rate 1INCH_USDT.Y 1min u=6.20 +1593
+03:53:59 watchdog coinalyze funding-rate 2.O 1min u=6.20 +1670
+03:54:12 watchdog coinalyze funding-rate 2.T 1min u=6.20 +1667
+03:54:25 watchdog coinalyze funding-rate 20.O 1min u=6.20 +1668
+03:54:37 watchdog coinalyze funding-rate 20.T 1min u=6.20 +1668
+03:54:50 watchdog coinalyze funding-rate 201.T 1min u=6.20 +1668
+03:55:03 watchdog coinalyze funding-rate 203.T 1min u=6.20 +1669
+03:55:15 watchdog coinalyze funding-rate 205.T 1min u=6.20 +1670
+03:55:28 watchdog coinalyze funding-rate 206.T 1min u=6.20 +1668
+03:55:41 watchdog coinalyze funding-rate 207.T 1min u=6.20 +1668
+03:55:53 watchdog coinalyze funding-rate 209.T 1min u=6.20 +1668
+03:56:06 watchdog coinalyze funding-rate 21.O 1min u=6.20 +1667
+03:56:19 watchdog coinalyze funding-rate 21.T 1min u=6.20 +1670
+03:56:31 watchdog coinalyze funding-rate 210.T 1min u=6.20 +1667
+03:56:44 watchdog coinalyze funding-rate 211.T 1min u=6.20 +1668
+03:56:57 watchdog coinalyze funding-rate 212.T 1min u=6.20 +1668
+03:57:09 watchdog coinalyze funding-rate 214.T 1min u=6.20 +1669
+03:57:22 watchdog coinalyze funding-rate 215.T 1min u=6.20 +1667
+03:57:35 watchdog coinalyze funding-rate 216.T 1min u=6.20 +1669
+03:57:47 watchdog coinalyze funding-rate 217.T 1min u=6.20 +1668
+03:58:00 watchdog coinalyze funding-rate 218.T 1min u=6.20 +1668
+03:58:12 watchdog coinalyze funding-rate 219.T 1min u=6.20 +1501
+03:58:25 watchdog coinalyze funding-rate 22.O 1min u=6.20 +1670
+03:58:38 watchdog coinalyze funding-rate 220.T 1min u=6.20 +1670
+03:58:50 watchdog coinalyze funding-rate 221.T 1min u=6.20 +1671
+03:59:03 watchdog coinalyze funding-rate 223.T 1min u=6.20 +1667
+03:59:16 watchdog coinalyze funding-rate 225.T 1min u=6.20 +1668
+03:59:28 watchdog coinalyze funding-rate 226.T 1min u=6.20 +1669
+03:59:41 watchdog coinalyze funding-rate 228.T 1min u=6.20 +1671
+03:59:54 watchdog coinalyze funding-rate 23.O 1min u=6.20 +1670
+04:00:06 watchdog coinalyze funding-rate 23.T 1min u=6.20 +1670
+04:00:19 watchdog coinalyze funding-rate 230.T 1min u=6.20 +1667
+04:00:32 watchdog coinalyze funding-rate 231.T 1min u=6.20 +1671
+04:00:44 watchdog coinalyze funding-rate 232.T 1min u=6.20 +1668
+04:00:57 watchdog coinalyze funding-rate 233.T 1min u=6.20 +1670
+04:01:10 watchdog coinalyze funding-rate 24.O 1min u=6.20 +1669
+04:01:22 watchdog coinalyze funding-rate 24.T 1min u=6.20 +1670
+04:01:35 watchdog coinalyze funding-rate 25.O 1min u=6.20 +1667
+04:01:48 watchdog coinalyze funding-rate 25.T 1min u=6.20 +1668
+04:02:00 watchdog coinalyze funding-rate 26.O 1min u=6.20 +1669
+04:02:13 watchdog coinalyze funding-rate 26.T 1min u=6.20 +1670
+04:02:26 watchdog coinalyze funding-rate 27.O 1min u=6.20 +1668
+04:02:38 watchdog coinalyze funding-rate 27.T 1min u=6.20 +1670
+04:02:51 watchdog coinalyze funding-rate 28.O 1min u=6.20 +1668
+04:03:04 watchdog coinalyze funding-rate 29.O 1min u=6.20 +1668
+04:03:16 watchdog coinalyze funding-rate 29.T 1min u=6.20 +1669
+04:03:29 watchdog coinalyze funding-rate 2Z.H 1min u=6.20 +1670
+04:03:42 watchdog coinalyze funding-rate 2ZUSDT.6 1min u=6.20 +1668
