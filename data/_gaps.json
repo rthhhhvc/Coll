@@ -84,94 +84,94 @@
   "source": "bybit"
  },
  "bybit:funding:RAYSOLUSDT": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400",
-  "first_seen": "2026-12-25 19:59",
-  "last_seen": "2026-12-25 19:59",
+  "first_seen": "2026-12-25 14:12",
+  "last_seen": "2026-12-26 01:01",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:15min": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 19:58",
-  "last_seen": "2026-12-25 19:58",
+  "first_seen": "2026-12-25 14:09",
+  "last_seen": "2026-12-26 01:00",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:1d": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 19:59",
-  "last_seen": "2026-12-25 19:59",
+  "first_seen": "2026-12-25 14:12",
+  "last_seen": "2026-12-26 01:01",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:1h": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 19:59",
-  "last_seen": "2026-12-25 19:59",
+  "first_seen": "2026-12-25 14:10",
+  "last_seen": "2026-12-26 01:00",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:30min": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 19:58",
-  "last_seen": "2026-12-25 19:58",
+  "first_seen": "2026-12-25 14:09",
+  "last_seen": "2026-12-26 01:00",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:4h": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 19:59",
-  "last_seen": "2026-12-25 19:59",
+  "first_seen": "2026-12-25 14:12",
+  "last_seen": "2026-12-26 01:00",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:5min": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 19:58",
-  "last_seen": "2026-12-25 19:58",
+  "first_seen": "2026-12-25 14:09",
+  "last_seen": "2026-12-26 01:00",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:15min": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 19:53",
-  "last_seen": "2026-12-25 19:53",
+  "first_seen": "2026-12-25 14:08",
+  "last_seen": "2026-12-26 00:58",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:1d": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 19:58",
-  "last_seen": "2026-12-25 19:58",
+  "first_seen": "2026-12-25 14:08",
+  "last_seen": "2026-12-26 01:00",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:1h": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 19:57",
-  "last_seen": "2026-12-25 19:57",
+  "first_seen": "2026-12-25 14:08",
+  "last_seen": "2026-12-26 00:59",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:30min": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 19:53",
-  "last_seen": "2026-12-25 19:53",
+  "first_seen": "2026-12-25 14:08",
+  "last_seen": "2026-12-26 00:59",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:4h": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 19:57",
-  "last_seen": "2026-12-25 19:57",
+  "first_seen": "2026-12-25 14:08",
+  "last_seen": "2026-12-26 00:59",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:5min": {
-  "attempts": 1,
+  "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 19:53",
-  "last_seen": "2026-12-25 19:53",
+  "first_seen": "2026-12-25 14:07",
+  "last_seen": "2026-12-26 00:58",
   "source": "bybit"
  },
  "defillama:overview:derivatives": {
@@ -210,10 +210,10 @@
   "source": "defillama"
  },
  "defillama:tvl_XO": {
-  "attempts": 14,
+  "attempts": 15,
   "detail": "HTTP 404",
   "first_seen": "2026-12-14 06:28",
-  "last_seen": "2026-12-25 21:11",
+  "last_seen": "2026-12-26 02:37",
   "source": "defillama"
  }
 }
