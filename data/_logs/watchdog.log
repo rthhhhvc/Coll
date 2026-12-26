@@ -1,162 +1,84 @@
-04:21:02 watchdog: 60088 دیتاست پایش شد، 42295 فوری (≥0.35)، 23460 خطرناک (≥0.80)
-04:21:18 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=8.72 +0
-04:21:34 watchdog coinalyze ohlcv GUAUSDT_PERP.A 1min u=8.72 +0
-04:21:50 watchdog coinalyze open-interest GUAUSDT_PERP.A 1min u=8.72 +0
-04:22:05 watchdog coinalyze predicted-funding-rate GUAUSDT_PERP.A 1min u=8.72 +0
-04:22:18 watchdog coinalyze ohlcv ALCH_USDT.Y 1min u=6.81 +447
-04:22:30 watchdog coinalyze ohlcv HHGRACE_USDT.Y 1min u=6.81 +187
-04:22:42 watchdog coinalyze open-interest AKAMUSDT.6 1min u=6.81 +620
-04:22:54 watchdog coinalyze ohlcv AIGENSYN_USDT.Y 1min u=6.81 +419
-04:23:07 watchdog coinalyze ohlcv CUSDT.S 1min u=6.81 +42
-04:23:19 watchdog coinalyze ohlcv PERP_DOGE_USDT.W 1min u=6.81 +11
-04:23:31 watchdog coinalyze open-interest PERP_DOGE_USDT.W 1min u=6.81 +11
-04:23:44 watchdog coinalyze ohlcv ARTYSTOCKUSDT.6 1min u=6.81 +911
-04:23:56 watchdog coinalyze ohlcv PERP_DOT_USDT.W 1min u=6.81 +11
-04:24:09 watchdog coinalyze open-interest ARTYSTOCKUSDT.6 1min u=6.81 +911
-04:24:21 watchdog coinalyze open-interest PERP_DOT_USDT.W 1min u=6.81 +11
-04:24:33 watchdog coinalyze ohlcv PERP_OP_USDT.W 1min u=6.81 +6
-04:24:45 watchdog coinalyze open-interest PERP_OP_USDT.W 1min u=6.81 +6
-04:24:58 watchdog coinalyze ohlcv PERP_TIA_USDT.W 1min u=6.81 +0
-04:25:10 watchdog coinalyze ohlcv PERP_W_USDT.W 1min u=6.81 +1
-04:25:22 watchdog coinalyze open-interest PERP_TIA_USDT.W 1min u=6.81 +0
-04:25:34 watchdog coinalyze open-interest PERP_W_USDT.W 1min u=6.81 +1
-04:25:47 watchdog coinalyze ohlcv PERP_ARB_USDT.W 1min u=6.81 +3
-04:25:59 watchdog coinalyze ohlcv PERP_VIRTUAL_USDT.W 1min u=6.81 +10
-04:26:11 watchdog coinalyze open-interest PERP_ARB_USDT.W 1min u=6.81 +3
-04:26:24 watchdog coinalyze open-interest PERP_VIRTUAL_USDT.W 1min u=6.81 +10
-04:26:36 watchdog coinalyze ohlcv AGPU_USDT.Y 1min u=6.81 +526
-04:26:48 watchdog coinalyze ohlcv AKAM_USDT.Y 1min u=6.81 +118
-04:27:01 watchdog coinalyze ohlcv AEHRUSDT_PERP.3 1min u=6.80 +1161
-04:27:14 watchdog coinalyze open-interest AEHRUSDT_PERP.3 1min u=6.80 +1161
-04:27:26 watchdog coinalyze ohlcv ADSK_USDT.Y 1min u=6.80 +76
-04:27:38 watchdog coinalyze ohlcv AMZN_USDC-PERPETUAL.2 1min u=6.80 +345
-04:27:50 watchdog coinalyze open-interest AMZN_USDC-PERPETUAL.2 1min u=6.80 +345
-04:28:03 watchdog coinalyze ohlcv MOUTAI_USDT.Y 1min u=6.80 +61
-04:28:15 watchdog coinalyze ohlcv AIOUSDT.S 1min u=6.79 +85
-04:28:28 watchdog coinalyze ohlcv ARKKUSDT.6 1min u=6.79 +1089
-04:28:40 watchdog coinalyze open-interest ARKKUSDT.6 1min u=6.79 +1087
-04:28:53 watchdog coinalyze ohlcv AMZUUSDT.6 1min u=6.79 +585
-04:29:05 watchdog coinalyze open-interest AMZUUSDT.6 1min u=6.79 +585
-04:29:17 watchdog coinalyze ohlcv API3_USDT.Y 1min u=6.79 +758
-04:29:30 watchdog coinalyze ohlcv ARBUSDT_PERP.F 1min u=6.79 +155
-04:29:42 watchdog coinalyze open-interest ARBUSDT_PERP.F 1min u=6.79 +155
-04:29:54 watchdog coinalyze ohlcv BEUSDT.S 1min u=6.78 +137
-04:30:07 watchdog coinalyze ohlcv AMZNUSDT.S 1min u=6.78 +700
-04:30:19 watchdog coinalyze ohlcv BABAUSDT.S 1min u=6.78 +223
-04:30:31 watchdog coinalyze ohlcv MEITUANUSDT.S 1min u=6.78 +52
-04:30:44 watchdog coinalyze ohlcv AEROUSDT.S 1min u=6.78 +984
-04:30:56 watchdog coinalyze ohlcv AMATUSDT.S 1min u=6.78 +214
-04:31:08 watchdog coinalyze ohlcv APLD_USDT.Y 1min u=6.78 +296
-04:31:21 watchdog coinalyze ohlcv AVGOUSDT.S 1min u=6.78 +401
-04:31:33 watchdog coinalyze ohlcv NVOUSDT.S 1min u=6.78 +8
-04:31:45 watchdog coinalyze ohlcv AEVO_USDT.Y 1min u=6.78 +637
-04:31:58 watchdog coinalyze ohlcv ALPINE_USDT.Y 1min u=6.78 +684
-04:32:10 watchdog coinalyze ohlcv DISUSDT.S 1min u=6.78 +24
-04:32:22 watchdog coinalyze ohlcv NEM_USDT.Y 1min u=6.78 +4
-04:32:34 watchdog coinalyze ohlcv ANET_USDT.Y 1min u=6.78 +332
-04:32:47 watchdog coinalyze ohlcv ASTR_USDT.Y 1min u=6.78 +847
-04:32:59 watchdog coinalyze funding-rate AMEC_USDT.Y 1min u=6.77 +1528
-04:33:12 watchdog coinalyze predicted-funding-rate AMEC_USDT.Y 1min u=6.77 +1528
-04:33:24 watchdog coinalyze ohlcv AMDL_USDT.Y 1min u=6.77 +595
-04:33:37 watchdog coinalyze ohlcv APT_USDC-PERPETUAL.2 1min u=6.77 +798
-04:33:49 watchdog coinalyze open-interest APT_USDC-PERPETUAL.2 1min u=6.77 +798
-04:34:02 watchdog coinalyze ohlcv AMDLUSDT.6 1min u=6.77 +1503
-04:34:15 watchdog coinalyze open-interest AMDLUSDT.6 1min u=6.77 +1503
-04:34:28 watchdog coinalyze ohlcv APLDUSDT_PERP.3 1min u=6.76 +1505
-04:34:40 watchdog coinalyze ohlcv COHRUSDT.S 1min u=6.76 +141
-04:34:53 watchdog coinalyze open-interest APLDUSDT_PERP.3 1min u=6.76 +1509
-04:35:05 watchdog coinalyze ohlcv NOKUSDT.S 1min u=6.76 +21
-04:35:17 watchdog coinalyze ohlcv AMGNUSDT_PERP.3 1min u=6.75 +400
-04:35:30 watchdog coinalyze open-interest AMGNUSDT_PERP.3 1min u=6.75 +400
-04:35:42 watchdog coinalyze ohlcv ARPA_USDT.Y 1min u=6.75 +1384
-04:35:55 watchdog coinalyze ohlcv AGPUUSDT_PERP.3 1min u=6.75 +1169
-04:36:07 watchdog coinalyze ohlcv APP.X 1min u=6.75 +272
-04:36:20 watchdog coinalyze ohlcv ASRUSDT.6 1min u=6.75 +1549
-04:36:33 watchdog coinalyze open-interest AGPUUSDT_PERP.3 1min u=6.75 +1169
-04:36:46 watchdog coinalyze open-interest ASRUSDT.6 1min u=6.75 +1556
-04:36:58 watchdog coinalyze ohlcv ARKMUSDT.S 1min u=6.75 +26
-04:37:10 watchdog coinalyze ohlcv ANTA_USDT.Y 1min u=6.75 +37
-04:37:23 watchdog coinalyze ohlcv AMAT.X 1min u=6.75 +1453
-04:37:36 watchdog coinalyze funding-rate ALB_USDT.Y 1min u=6.75 +1606
-04:37:48 watchdog coinalyze funding-rate APH_USDT.Y 1min u=6.75 +1581
-04:38:01 watchdog coinalyze predicted-funding-rate ALB_USDT.Y 1min u=6.75 +1607
-04:38:13 watchdog coinalyze predicted-funding-rate APH_USDT.Y 1min u=6.75 +1581
-04:38:25 watchdog coinalyze ohlcv ARKUSDT.S 1min u=6.74 +104
-04:38:38 watchdog coinalyze ohlcv BRKBUSDT.S 1min u=6.74 +85
-04:38:50 watchdog coinalyze funding-rate ANTA_USDT.Y 1min u=6.74 +1594
-04:39:03 watchdog coinalyze ohlcv ASMLUSDT.6 1min u=6.74 +1518
-04:39:16 watchdog coinalyze open-interest ASMLUSDT.6 1min u=6.74 +1520
-04:39:29 watchdog coinalyze predicted-funding-rate ANTA_USDT.Y 1min u=6.74 +1594
-04:39:42 watchdog coinalyze ohlcv AMDUSDT.S 1min u=6.74 +1425
-04:39:54 watchdog coinalyze ohlcv ANIMEUSDT.S 1min u=6.74 +238
-04:40:06 watchdog coinalyze ohlcv APEUSDT_PERP.F 1min u=6.74 +238
-04:40:18 watchdog coinalyze open-interest APEUSDT_PERP.F 1min u=6.74 +238
-04:40:31 watchdog coinalyze ohlcv AMD_USDC-PERPETUAL.2 1min u=6.74 +1509
-04:40:43 watchdog coinalyze ohlcv LIN_USDT.Y 1min u=6.74 +9
-04:40:56 watchdog coinalyze open-interest AMD_USDC-PERPETUAL.2 1min u=6.74 +1510
-04:41:09 watchdog coinalyze ohlcv AIOT_USDT.Y 1min u=6.74 +1570
-04:41:22 watchdog coinalyze ohlcv AMCUSDT.6 1min u=6.74 +658
-04:41:34 watchdog coinalyze open-interest AMCUSDT.6 1min u=6.74 +657
-04:41:47 watchdog coinalyze ohlcv AGTUSDT.S 1min u=6.74 +800
-04:41:59 watchdog coinalyze ohlcv APTUSDT_PERP.F 1min u=6.74 +87
-04:42:11 watchdog coinalyze open-interest APTUSDT_PERP.F 1min u=6.74 +87
-04:42:24 watchdog coinalyze ohlcv ARIAUSDT.S 1min u=6.74 +1334
-04:42:36 watchdog coinalyze ohlcv ARPAUSDT.S 1min u=6.74 +710
-04:42:49 watchdog coinalyze ohlcv BLSH_USDT.Y 1min u=6.74 +64
-04:43:01 watchdog coinalyze ohlcv ANETUSDT.6 1min u=6.73 +1224
-04:43:14 watchdog coinalyze open-interest ANETUSDT.6 1min u=6.73 +1224
-04:43:27 watchdog coinalyze ohlcv AIAUSDT.S 1min u=6.73 +803
-04:43:39 watchdog coinalyze ohlcv APRUSDT.S 1min u=6.73 +1524
-04:43:52 watchdog coinalyze ohlcv ARMUSDT.6 1min u=6.73 +1526
-04:44:05 watchdog coinalyze ohlcv ARM_USDC-PERPETUAL.2 1min u=6.73 +1066
-04:44:18 watchdog coinalyze open-interest ARMUSDT.6 1min u=6.73 +1529
-04:44:30 watchdog coinalyze open-interest ARM_USDC-PERPETUAL.2 1min u=6.73 +1066
-04:44:42 watchdog coinalyze ohlcv PERP_SUSHI_USDT.W 1min u=6.73 +0
-04:44:55 watchdog coinalyze open-interest PERP_SUSHI_USDT.W 1min u=6.73 +0
-04:45:07 watchdog coinalyze ohlcv ANIME_USDT.Y 1min u=6.73 +426
-04:45:20 watchdog coinalyze ohlcv APLDUSDT.6 1min u=6.73 +1372
-04:45:33 watchdog coinalyze open-interest APLDUSDT.6 1min u=6.73 +1372
-04:45:45 watchdog coinalyze ohlcv AIOTUSDT.S 1min u=6.73 +309
-04:45:58 watchdog coinalyze ohlcv AEHRUSDT.6 1min u=6.73 +1504
-04:46:10 watchdog coinalyze ohlcv AKESO_USDT.Y 1min u=6.73 +433
-04:46:23 watchdog coinalyze open-interest AEHRUSDT.6 1min u=6.73 +1504
-04:46:35 watchdog coinalyze ohlcv ANKR_USDT.Y 1min u=6.73 +585
-04:46:48 watchdog coinalyze predicted-funding-rate AEHRUSDT.6 1min u=6.73 +1556
-04:47:01 watchdog coinalyze predicted-funding-rate AKAMUSDT.6 1min u=6.73 +1693
-04:47:13 watchdog coinalyze funding-rate APLD_USDT.Y 1min u=6.73 +1549
-04:47:26 watchdog coinalyze ohlcv ANTAUSDT.6 1min u=6.73 +1545
-04:47:26 rate limited, sleeping 2 s
-04:47:35 rate limited, sleeping 56 s
-04:48:31 rate limited, sleeping 0 s
-04:48:39 rate limited, sleeping 56 s
-04:49:36 rate limited, sleeping 0 s
-04:49:41 rate limited, sleeping 55 s
-04:50:41 watchdog coinalyze ohlcv ASTERPERP.6 1min u=6.73 +809
-04:50:43 rate limited, sleeping 52 s
-04:51:35 rate limited, sleeping 0 s
-04:51:44 rate limited, sleeping 56 s
-04:52:40 rate limited, sleeping 0 s
-04:52:49 rate limited, sleeping 56 s
-04:53:45 rate limited, sleeping 0 s
-04:53:53 watchdog coinalyze open-interest ASTERPERP.6 1min u=6.73 +809
-04:53:54 rate limited, sleeping 55 s
-04:54:49 rate limited, sleeping 0 s
-04:54:57 rate limited, sleeping 56 s
-04:55:53 rate limited, sleeping 0 s
-04:55:59 rate limited, sleeping 55 s
-04:56:54 rate limited, sleeping 0 s
-04:56:59 rate limited, sleeping 55 s
-04:58:01 rate limited, sleeping 52 s
-04:58:53 rate limited, sleeping 0 s
-04:59:00 watchdog coinalyze predicted-funding-rate APLD_USDT.Y 1min u=6.73 +1549
-04:59:02 rate limited, sleeping 56 s
-04:59:58 rate limited, sleeping 0 s
-05:00:05 rate limited, sleeping 57 s
-05:01:02 rate limited, sleeping 0 s
-05:01:08 rate limited, sleeping 55 s
-05:02:03 rate limited, sleeping 0 s
-05:02:11 rate limited, sleeping 56 s
-05:03:07 rate limited, sleeping 0 s
-05:03:17 rate limited, sleeping 55 s
-05:04:12 rate limited, sleeping 0 s
-05:04:18 watchdog coinalyze ohlcv AMDSTOCKUSDT.6 1min u=6.73 +1519
+05:16:54 watchdog: 60088 دیتاست پایش شد، 42200 فوری (≥0.35)، 23361 خطرناک (≥0.80)
+05:16:54 rate limited, sleeping 6 s
+05:17:01 rate limited, sleeping 0 s
+05:17:09 rate limited, sleeping 56 s
+05:18:05 rate limited, sleeping 0 s
+05:18:11 rate limited, sleeping 55 s
+05:19:13 rate limited, sleeping 52 s
+05:20:05 rate limited, sleeping 0 s
+05:20:11 rate limited, sleeping 55 s
+05:21:06 rate limited, sleeping 0 s
+05:21:15 rate limited, sleeping 56 s
+05:22:11 rate limited, sleeping 0 s
+05:22:18 watchdog coinalyze funding-rate GUAUSDT_PERP.A 1min u=8.76 +0
+05:22:19 rate limited, sleeping 56 s
+05:23:25 rate limited, sleeping 51 s
+05:24:21 watchdog coinalyze ohlcv GUAUSDT_PERP.A 1min u=8.76 +0
+05:24:25 rate limited, sleeping 51 s
+05:25:23 rate limited, sleeping 52 s
+05:26:16 rate limited, sleeping 0 s
+05:26:22 rate limited, sleeping 58 s
+05:27:24 watchdog coinalyze open-interest GUAUSDT_PERP.A 1min u=8.76 +0
+05:27:24 rate limited, sleeping 56 s
+05:28:21 rate limited, sleeping 0 s
+05:28:26 rate limited, sleeping 55 s
+05:29:30 rate limited, sleeping 51 s
+05:30:28 watchdog coinalyze predicted-funding-rate GUAUSDT_PERP.A 1min u=8.76 +0
+05:30:30 rate limited, sleeping 51 s
+05:31:28 rate limited, sleeping 52 s
+05:32:20 rate limited, sleeping 0 s
+05:32:26 rate limited, sleeping 55 s
+05:33:21 rate limited, sleeping 0 s
+05:33:29 watchdog coinalyze ohlcv PERP_TIA_USDT.W 1min u=6.85 +0
+05:33:30 rate limited, sleeping 56 s
+05:34:26 rate limited, sleeping 0 s
+05:34:33 rate limited, sleeping 57 s
+05:35:30 rate limited, sleeping 0 s
+05:35:35 rate limited, sleeping 55 s
+05:36:30 rate limited, sleeping 0 s
+05:36:37 rate limited, sleeping 58 s
+05:37:37 rate limited, sleeping 58 s
+05:38:42 watchdog coinalyze open-interest PERP_TIA_USDT.W 1min u=6.85 +0
+05:38:43 rate limited, sleeping 52 s
+05:39:35 rate limited, sleeping 0 s
+05:39:40 rate limited, sleeping 55 s
+05:40:35 rate limited, sleeping 0 s
+05:40:44 rate limited, sleeping 56 s
+05:41:40 rate limited, sleeping 0 s
+05:41:49 rate limited, sleeping 55 s
+05:42:44 rate limited, sleeping 0 s
+05:42:53 rate limited, sleeping 56 s
+05:43:49 rate limited, sleeping 0 s
+05:43:54 rate limited, sleeping 55 s
+05:44:51 watchdog coinalyze ohlcv PERP_SUSHI_USDT.W 1min u=6.77 +0
+05:44:57 rate limited, sleeping 52 s
+05:45:49 rate limited, sleeping 0 s
+05:45:58 rate limited, sleeping 56 s
+05:46:54 rate limited, sleeping 0 s
+05:47:02 watchdog coinalyze open-interest PERP_SUSHI_USDT.W 1min u=6.77 +0
+05:47:03 rate limited, sleeping 56 s
+05:47:59 rate limited, sleeping 0 s
+05:48:08 rate limited, sleeping 56 s
+05:49:12 rate limited, sleeping 52 s
+05:50:04 rate limited, sleeping 0 s
+05:50:11 watchdog coinalyze ohlcv ASTSUSDT.6 1min u=6.77 +1543
+05:50:13 rate limited, sleeping 55 s
+05:51:08 rate limited, sleeping 0 s
+05:51:17 rate limited, sleeping 56 s
+05:52:13 rate limited, sleeping 0 s
+05:52:22 rate limited, sleeping 55 s
+05:53:17 rate limited, sleeping 0 s
+05:53:24 rate limited, sleeping 57 s
+05:54:22 rate limited, sleeping 0 s
+05:54:27 rate limited, sleeping 55 s
+05:55:22 rate limited, sleeping 0 s
+05:55:29 watchdog coinalyze open-interest AMDSTOCKUSDT.6 1min u=6.77 +1522
+05:55:31 rate limited, sleeping 56 s
+05:56:27 rate limited, sleeping 0 s
+05:56:34 rate limited, sleeping 57 s
+05:57:31 rate limited, sleeping 0 s
+05:57:40 rate limited, sleeping 56 s
+05:58:36 rate limited, sleeping 0 s
+05:58:45 rate limited, sleeping 55 s
+05:59:40 rate limited, sleeping 0 s
+05:59:47 watchdog coinalyze open-interest ASTSUSDT.6 1min u=6.77 +1543
