@@ -86,92 +86,92 @@
  "bybit:funding:RAYSOLUSDT": {
   "attempts": 2,
   "detail": "code 400",
-  "first_seen": "2026-12-25 14:12",
-  "last_seen": "2026-12-26 01:01",
+  "first_seen": "2026-12-25 19:59",
+  "last_seen": "2026-12-26 06:31",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:15min": {
   "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 14:09",
-  "last_seen": "2026-12-26 01:00",
+  "first_seen": "2026-12-25 19:58",
+  "last_seen": "2026-12-26 06:29",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:1d": {
   "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 14:12",
-  "last_seen": "2026-12-26 01:01",
+  "first_seen": "2026-12-25 19:59",
+  "last_seen": "2026-12-26 06:31",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:1h": {
   "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 14:10",
-  "last_seen": "2026-12-26 01:00",
+  "first_seen": "2026-12-25 19:59",
+  "last_seen": "2026-12-26 06:30",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:30min": {
   "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 14:09",
-  "last_seen": "2026-12-26 01:00",
+  "first_seen": "2026-12-25 19:58",
+  "last_seen": "2026-12-26 06:29",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:4h": {
   "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 14:12",
-  "last_seen": "2026-12-26 01:00",
+  "first_seen": "2026-12-25 19:59",
+  "last_seen": "2026-12-26 06:30",
   "source": "bybit"
  },
  "bybit:ls:RAYSOLUSDT:5min": {
   "attempts": 2,
   "detail": "code 400 params error: symbol not support",
-  "first_seen": "2026-12-25 14:09",
-  "last_seen": "2026-12-26 01:00",
+  "first_seen": "2026-12-25 19:58",
+  "last_seen": "2026-12-26 06:29",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:15min": {
   "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 14:08",
-  "last_seen": "2026-12-26 00:58",
+  "first_seen": "2026-12-25 19:53",
+  "last_seen": "2026-12-26 06:28",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:1d": {
   "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 14:08",
-  "last_seen": "2026-12-26 01:00",
+  "first_seen": "2026-12-25 19:58",
+  "last_seen": "2026-12-26 06:29",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:1h": {
   "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 14:08",
-  "last_seen": "2026-12-26 00:59",
+  "first_seen": "2026-12-25 19:57",
+  "last_seen": "2026-12-26 06:28",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:30min": {
   "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 14:08",
-  "last_seen": "2026-12-26 00:59",
+  "first_seen": "2026-12-25 19:53",
+  "last_seen": "2026-12-26 06:28",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:4h": {
   "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 14:08",
-  "last_seen": "2026-12-26 00:59",
+  "first_seen": "2026-12-25 19:57",
+  "last_seen": "2026-12-26 06:29",
   "source": "bybit"
  },
  "bybit:oi:RAYSOLUSDT:5min": {
   "attempts": 2,
   "detail": "code 400 params error: Symbol Is Invalid",
-  "first_seen": "2026-12-25 14:07",
-  "last_seen": "2026-12-26 00:58",
+  "first_seen": "2026-12-25 19:53",
+  "last_seen": "2026-12-26 06:27",
   "source": "bybit"
  },
  "defillama:overview:derivatives": {
@@ -213,7 +213,7 @@
   "attempts": 15,
   "detail": "HTTP 404",
   "first_seen": "2026-12-14 06:28",
-  "last_seen": "2026-12-26 02:37",
+  "last_seen": "2026-12-26 07:52",
   "source": "defillama"
  }
 }
